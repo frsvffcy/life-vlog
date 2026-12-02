@@ -29,9 +29,35 @@ nav:
           - travel/taipei-xinyi/2026-10-04-yongchunpi-wetland-park.md
   - 娛樂:
       - entertainment/index.md
+      - 紀錄片:
+          - entertainment/documentaries/index.md
+          - entertainment/documentaries/2026-12-02-daming-food-documentary-recommendations.md
+      - 小說閱讀:
+          - entertainment/novels/index.md
+          - entertainment/novels/2026-12-02-chaochaoda-infinite-horror-review.md
+          - entertainment/novels/2026-12-02-mugentrialspace-infinite-flow-classics.md
+          - entertainment/novels/2026-12-02-yc-chien0108-webnovel-recommendations.md
+          - entertainment/novels/2026-12-02-thea-li-danmei-novel-recommendations.md
       - AI 漫劇:
           - entertainment/ai-drama/index.md
+          - entertainment/ai-drama/2026-12-02-nameizhishiku-short-drama-recommendations.md
+          - entertainment/ai-drama/2026-12-02-abbydoesglow-redfruit-ai-drama-recommendations.md
+          - entertainment/ai-drama/2026-12-02-shppybaby0409-surgeon-ai-drama-review.md
+          - entertainment/ai-drama/2026-12-02-divisionloner-ai-drama-recommendations.md
+          - entertainment/ai-drama/2026-12-02-aurorahong7-redfruit-completed-drama-recommendations.md
           - entertainment/ai-drama/2026-10-04-ai-drama-recommendations.md
+      - AI 互動文字遊戲:
+          - entertainment/ai-interactive-games/index.md
+          - entertainment/ai-interactive-games/2026-12-01-lunly-before-spring-ai-dating-simulator.md
+  - 生活指南:
+      - life-guides/index.md
+      - life-guides/2026-12-02-iris-wan-wan-xiaogou-qianqian-book-review.md
+      - life-guides/2026-11-28-high-value-life-guide-online-reader.md
+      - 親子教養:
+          - life-guides/parenting/index.md
+          - life-guides/parenting/2026-12-02-hsiung-patricia-eight-lessons-for-daughters.md
+          - life-guides/parenting/2026-12-02-carryliu-growing-child-parent-communication.md
+          - life-guides/parenting/2026-12-02-prince-floor-childhood-gentleness.md
   - 學習:
       - learning/index.md
       - AI 產圖:
@@ -65,6 +91,13 @@ nav:
           - learning/ai-video/2026-10-04-video-autopilot-kit.md
       - AI 協作:
           - learning/ai-collaboration/index.md
+          - learning/ai-collaboration/2026-12-02-ollama-hermes-local-coding-agent-workflow.md
+          - learning/ai-collaboration/2026-12-02-rea-ai-agent-software-reverse-engineering.md
+          - learning/ai-collaboration/2026-11-30-codebase-memory-mcp-local-code-knowledge-graph.md
+          - learning/ai-collaboration/2026-11-30-alibaba-open-code-review-ai-code-review-cli.md
+          - learning/ai-collaboration/2026-11-30-leeunhn-ai-data-extractor-conversation-export.md
+          - learning/ai-collaboration/2026-11-30-worktrunk-git-worktree-manager.md
+          - learning/ai-collaboration/2026-11-30-agent-reach-multi-platform-agent-internet-access.md
           - learning/ai-collaboration/2026-11-26-claude-code-for-tutors.md
           - learning/ai-collaboration/2026-11-26-pii-guard.md
           - learning/ai-collaboration/2026-09-28-casper-ai-coding-series.md
@@ -77,16 +110,39 @@ nav:
           - learning/ai-technology/2026-11-26-d2l-zh-deep-learning.md
           - learning/ai-technology/2026-11-26-mlsysbook-machine-learning-systems.md
           - learning/ai-technology/2026-09-27-know-as-ui-ai-tutorials.md
+      - 語言學習:
+          - learning/language-learning/index.md
+          - learning/language-learning/2026-11-30-belinda-chatgpt-language-learning-prompts.md
+          - learning/language-learning/2026-11-27-manatan-immersive-language-learning.md
       - 英語學習:
           - learning/english/index.md
+          - learning/english/2026-12-02-happy3clatte-storyline-online-picture-books.md
           - learning/english/2026-11-26-one-page-a-day-english-reading.md
           - learning/english/2026-11-26-the-bookshelf-free-graded-readers.md
           - learning/english/2026-10-14-awesome-english-ebooks-magazines.md
           - learning/english/2026-10-09-star2497-gsat-vocabulary-flashcards.md
           - learning/english/2026-10-05-daily-dictation-ielts-listening.md
           - learning/english/2026-09-29-byoungd-up-english-learning-guide.md
+      - 學習方法:
+          - learning/study-methods/index.md
+          - learning/study-methods/2026-11-30-sam-jiang-ai-course-materials-visual-pdf.md
+          - learning/study-methods/2026-11-27-huberman-lab-learning-podcast-recommendations.md
+      - 低程式碼開發:
+          - learning/low-code/index.md
+          - learning/low-code/2026-11-30-tooljet-low-code-internal-tools-platform.md
+      - 系統設計:
+          - learning/system-design/index.md
+          - learning/system-design/2026-11-30-designed-to-scale-interactive-system-design.md
+          - learning/system-design/2026-11-30-algomaster-system-design-mock-interviews.md
+      - 影像編輯:
+          - learning/image-editing/index.md
+          - learning/image-editing/2026-11-30-jhangyu-lightcraft-photo-editor.md
+      - 檔案處理:
+          - learning/file-tools/index.md
+          - learning/file-tools/2026-12-02-filee-offline-file-converter.md
       - 前端開發:
           - learning/frontend/index.md
+          - learning/frontend/2026-11-30-falcodestudio-turso-edge-database.md
           - learning/frontend/2026-11-26-opencut-open-source-video-editor.md
           - learning/frontend/2026-10-08-claude-interactive-portfolio.md
           - learning/frontend/shaders-webgpu-components.md
