@@ -5,4 +5,5 @@
 - [桃竹苗宜](taoyuan-hsinchu-miaoli-yilan/index.md)
 - [中南部](central-south/index.md)
 - [日本](japan/index.md)
+- [泰國](thailand/index.md)
 - [住宿推薦](stays/index.md)
