@@ -1,5 +1,10 @@
 # AI 協作
 
+- [Lauren Tan：讓 AI Agent 可靠交付程式碼的 7 個 Repo 設計原則](2026-12-14-rocco-lauren-tan-ai-agent-reliable-codebase.md)
+- [Lazygit：用終端機 TUI 檢視 AI 產碼差異與管理 Git](2026-12-14-aiposthub-lazygit-terminal-git-ui.md)
+- [Google AI Pro／Ultra 權益與 Agent 工具鏈：Colab、Flow 與雲端額度](2026-12-10-agent-flow-google-ai-plan-toolchain.md)
+- [Gemini Pro 遠端 Linux 任務環境：啟用方式與實測規格](2026-12-10-s2339956-gemini-remote-linux-environment.md)
+- [Cinematic Deck：把課程大綱做成故事型 3D 電影簡報](2026-12-10-romanticamaj-cinematic-deck.md)
 - [Ollama + Hermes：本地模型 coding agent 工作流與 Strata 推論選項](2026-12-02-ollama-hermes-local-coding-agent-workflow.md)
 - [REA：讓 AI Agent 以證據調查應用程式與原生程式](2026-12-02-rea-ai-agent-software-reverse-engineering.md)
 - [codebase-memory-mcp：供 AI Agent 查詢的本機程式碼知識圖譜](2026-11-30-codebase-memory-mcp-local-code-knowledge-graph.md)

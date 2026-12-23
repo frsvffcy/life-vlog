@@ -3,3 +3,5 @@
 site/
 vault/.obsidian/
 vault/.trash/
+/vault/attachments/**/*.mp4
+/vault/attachments/**/*.webm

@@ -1,5 +1,11 @@
 # AI 產圖
 
+- [原照片轉日系超現實空間敘事漫畫：3:4 上下雙區提示詞](2026-12-22-adorcc88-japanese-surreal-comic-prompt.md)
+- [Dreamy AI Landscapes：古樹、森林與湖泊的九幅夢幻景觀](2026-12-14-lofipromt-dreamy-ai-landscapes.md)
+- [照片轉復古 risograph 明信片：3:4 上下雙區提示詞](2026-12-14-cicichang-journal-risograph-postcard-prompt.md)
+- [上傳照片轉成浮雕紙雕海報：3:4 上下雙區提示詞](2026-12-14-cicichang-journal-embossed-paper-relief-poster-prompt.md)
+- [日系旅行人物插畫提示詞：以目的地場景營造旅途瞬間](2026-12-14-ai-traveler-k-anime-travel-illustration-prompt.md)
+- [墨線水粉風格的台灣城市海報提示詞](2026-12-10-ai-traveler-k-ink-gouache-city-poster-prompt.md)
 - [把旅遊照變成等角微縮模型海報](travel-photo-diorama.md)
 - [Gjirokastër 旅遊藝術海報 AI 提示詞範例](2026-10-06-gjirokaster-travel-poster.md)
 - [AI Visual Prompt Cookbook：可重複使用的視覺規格庫](2026-10-06-ai-visual-prompt-cookbook.md)

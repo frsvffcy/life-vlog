@@ -13,8 +13,20 @@ nav:
   - 收件匣: inbox/index.md
   - 美食:
       - food/index.md
+      - 食譜:
+          - food/recipes/index.md
+          - food/recipes/2026-12-22-whereryoum-rice-cooker-weekly-menus.md
+          - food/recipes/2026-12-22-whereryoum-balanced-weekly-menus.md
+          - food/recipes/2026-12-22-whereryoum-air-fryer-weekly-menus.md
+          - food/recipes/2026-12-22-o1120823-nine-family-snacks.md
+          - food/recipes/2026-12-22-haohao-eat-tw-traditional-braised-pork.md
+          - food/recipes/2026-12-14-yoyoqoo77-cola-braised-chicken-thighs.md
+          - food/recipes/2026-12-14-wowwssharon-braised-minced-pork-noodles.md
       - 新北・板橋:
           - food/banqiao/index.md
+          - food/banqiao/2026-12-22-food-bongbong-schumann-no6-banqiao.md
+          - food/banqiao/2026-12-22-min9199-xiri-hotel-showa-izakaya.md
+          - food/banqiao/2026-12-10-jianghook-banqiao-food-map.md
           - food/banqiao/2026-11-19-guike-teppanyaki.md
           - food/banqiao/2026-10-07-banqiao-food-community-recommendations.md
           - food/banqiao/2026-10-06-flag-pasta.md
@@ -24,6 +36,29 @@ nav:
           - food/banqiao/2025-11-05-banqiao-local-food-contest.md
   - 旅遊:
       - travel/index.md
+      - travel/2026-12-22-karin-butterfly-yonggong-lane500-bald-cypress.md
+      - travel/2026-12-22-sky0415-siho-aquatic-tourism-factory-yilan.md
+      - travel/2026-12-10-corr1029-tongmeng-farm-miaoli.md
+      - travel/2026-12-10-vicki-sun-taipingshan-route-and-bongbong-train.md
+      - travel/2026-12-10-yuhsin-liu-ishigaki-trip-notes.md
+      - travel/2026-12-10-green-hill-nanwo-picnic.md
+      - travel/2026-12-10-dribs-drabs-sheipa-farm-stay.md
+      - travel/2026-12-10-fattsai-okinawa-2026-complete-guide.md
+      - travel/2026-12-10-jason-ddady-alishan-transport.md
+      - travel/2026-12-09-alexw0425-taipei-hidden-spots-part3.md
+      - travel/2026-12-09-linan73-family-friendly-stays.md
+      - travel/2026-12-09-pep0211-gongguan-xiaoguanyin-boardwalk.md
+      - travel/2026-12-09-welltravelglobal-yuanshan-walk.md
+      - travel/2026-12-09-jasonduh88-taipei-mrt-hiking-map.md
+      - travel/2026-12-09-jsimplelife-hengling-old-trail.md
+      - travel/2026-12-09-sky0415-nantou-attractions-map.md
+      - travel/2026-12-09-qqhairqq-neidong-waterfall.md
+      - travel/2026-12-09-lupandaaa-wangyougu-keelung.md
+      - travel/2026-12-09-roy-letsgo-wulai-pushi-hot-spring.md
+      - travel/2026-12-08-yoch2026-caoling-trail.md
+      - travel/2026-12-07-beckey0220-yuanei-creek.md
+      - travel/2026-12-07-yanhui63-houkan-trail-zhuzihu.md
+      - travel/2026-12-07-kuyou-food-dagouxi-yuanzue-waterfall.md
       - 台北・信義:
           - travel/taipei-xinyi/index.md
           - travel/taipei-xinyi/2026-10-04-yongchunpi-wetland-park.md
@@ -34,6 +69,7 @@ nav:
           - entertainment/documentaries/2026-12-02-daming-food-documentary-recommendations.md
       - 小說閱讀:
           - entertainment/novels/index.md
+          - entertainment/novels/2026-12-03-annlin01-webnovel-reading-list.md
           - entertainment/novels/2026-12-02-chaochaoda-infinite-horror-review.md
           - entertainment/novels/2026-12-02-mugentrialspace-infinite-flow-classics.md
           - entertainment/novels/2026-12-02-yc-chien0108-webnovel-recommendations.md
@@ -51,8 +87,13 @@ nav:
           - entertainment/ai-interactive-games/2026-12-01-lunly-before-spring-ai-dating-simulator.md
   - 生活指南:
       - life-guides/index.md
+      - life-guides/2026-12-14-cenelaine-autumn-healing-street-illustrations.md
+      - life-guides/2026-12-03-gogomm571-walking-pain-thread.md
       - life-guides/2026-12-02-iris-wan-wan-xiaogou-qianqian-book-review.md
       - life-guides/2026-11-28-high-value-life-guide-online-reader.md
+      - 健康資訊:
+          - life-guides/health/index.md
+          - life-guides/health/2026-12-14-nihaixia-tcm-agent-skill-learning-resource.md
       - 親子教養:
           - life-guides/parenting/index.md
           - life-guides/parenting/2026-12-02-hsiung-patricia-eight-lessons-for-daughters.md
@@ -60,8 +101,19 @@ nav:
           - life-guides/parenting/2026-12-02-prince-floor-childhood-gentleness.md
   - 學習:
       - learning/index.md
+      - learning/2026-12-10-iamjerryyang-edtech-learning-resources-aggregator.md
+      - learning/2026-12-10-iamjerryyang-elementary-science-learning-website.md
+      - learning/2026-12-03-zhoulanziyuan-ebook-treasure-chest.md
+      - learning/2026-12-03-zhoulanziyuan-financial-freedom-guide.md
+      - learning/2026-12-03-wenser2010-cross-disciplinary-book-list.md
+      - learning/2026-12-03-xiaomingx-ai-money-maker-handbook.md
       - AI 產圖:
           - learning/ai-image/index.md
+          - learning/ai-image/2026-12-22-adorcc88-japanese-surreal-comic-prompt.md
+          - learning/ai-image/2026-12-14-lofipromt-dreamy-ai-landscapes.md
+          - learning/ai-image/2026-12-14-cicichang-journal-risograph-postcard-prompt.md
+          - learning/ai-image/2026-12-14-cicichang-journal-embossed-paper-relief-poster-prompt.md
+          - learning/ai-image/2026-12-14-ai-traveler-k-anime-travel-illustration-prompt.md
           - learning/ai-image/travel-photo-diorama.md
           - learning/ai-image/2026-10-06-gjirokaster-travel-poster.md
           - learning/ai-image/2026-10-06-ai-visual-prompt-cookbook.md
@@ -87,10 +139,15 @@ nav:
           - learning/ai-image/2026-11-13-japanese-paper-cut-diorama.md
       - AI 產影片:
           - learning/ai-video/index.md
+          - learning/ai-video/2026-12-10-pound0423-paper-railway-papercraft-prompt.md
           - learning/ai-video/escape-into-2d-video.md
           - learning/ai-video/2026-10-04-video-autopilot-kit.md
       - AI 協作:
           - learning/ai-collaboration/index.md
+          - learning/ai-collaboration/2026-12-14-rocco-lauren-tan-ai-agent-reliable-codebase.md
+          - learning/ai-collaboration/2026-12-14-aiposthub-lazygit-terminal-git-ui.md
+          - learning/ai-collaboration/2026-12-10-agent-flow-google-ai-plan-toolchain.md
+          - learning/ai-collaboration/2026-12-10-romanticamaj-cinematic-deck.md
           - learning/ai-collaboration/2026-12-02-ollama-hermes-local-coding-agent-workflow.md
           - learning/ai-collaboration/2026-12-02-rea-ai-agent-software-reverse-engineering.md
           - learning/ai-collaboration/2026-11-30-codebase-memory-mcp-local-code-knowledge-graph.md
@@ -106,6 +163,13 @@ nav:
           - learning/ai-writing/2026-09-27-chinese-novelist-skill.md
       - AI 技術:
           - learning/ai-technology/index.md
+          - learning/ai-technology/2026-12-22-simplifyinai-pageindex-vectorless-rag.md
+          - learning/ai-technology/2026-12-22-predev-dario-xmemory-agent-memory.md
+          - learning/ai-technology/2026-12-14-aiposthub-haystack-modular-rag-agent-framework.md
+          - learning/ai-technology/2026-12-14-aiposthub-semantic-kernel-agent-framework.md
+          - learning/ai-technology/2026-12-14-aiposthub-quivr-continuous-ingestion-search-alerts.md
+          - learning/ai-technology/2026-12-14-aiposthub-txtai-all-in-one-ai-framework.md
+          - learning/ai-technology/2026-12-10-aiposthub-stanford-cs224w-graph-machine-learning.md
           - learning/ai-technology/2026-11-26-microsoft-ai-agents-for-beginners.md
           - learning/ai-technology/2026-11-26-d2l-zh-deep-learning.md
           - learning/ai-technology/2026-11-26-mlsysbook-machine-learning-systems.md
@@ -125,6 +189,7 @@ nav:
           - learning/english/2026-09-29-byoungd-up-english-learning-guide.md
       - 學習方法:
           - learning/study-methods/index.md
+          - learning/study-methods/2026-12-22-mapleeekuo-first-principles-thinking.md
           - learning/study-methods/2026-11-30-sam-jiang-ai-course-materials-visual-pdf.md
           - learning/study-methods/2026-11-27-huberman-lab-learning-podcast-recommendations.md
       - 低程式碼開發:
@@ -134,12 +199,16 @@ nav:
           - learning/system-design/index.md
           - learning/system-design/2026-11-30-designed-to-scale-interactive-system-design.md
           - learning/system-design/2026-11-30-algomaster-system-design-mock-interviews.md
+          - learning/system-design/2026-12-14-javaji-spring-boot-4.2-upgrade-notes.md
       - 影像編輯:
           - learning/image-editing/index.md
           - learning/image-editing/2026-11-30-jhangyu-lightcraft-photo-editor.md
       - 檔案處理:
           - learning/file-tools/index.md
           - learning/file-tools/2026-12-02-filee-offline-file-converter.md
+      - 知識管理:
+          - learning/knowledge-management/index.md
+          - learning/knowledge-management/2026-12-14-cxuanai-obsidian-local-knowledge-base.md
       - 前端開發:
           - learning/frontend/index.md
           - learning/frontend/2026-11-30-falcodestudio-turso-edge-database.md

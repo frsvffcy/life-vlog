@@ -1,5 +1,15 @@
 # AI 技術
 
+- [PageIndex：以階層式目錄與 LLM 推理取代向量檢索的 RAG 引擎](2026-12-22-simplifyinai-pageindex-vectorless-rag.md)
+- [xMemory：以先解耦再聚合的階層式檢索強化 AI Agent 長期記憶](2026-12-22-predev-dario-xmemory-agent-memory.md)
+- [Haystack：以顯式 Pipeline 建構 RAG 與 AI Agent 的 Python 框架](2026-12-14-aiposthub-haystack-modular-rag-agent-framework.md)
+- [Semantic Kernel：微軟多語言 Agent SDK 與 Microsoft Agent Framework 演進](2026-12-14-aiposthub-semantic-kernel-agent-framework.md)
+- [Quivr 2：持續內容匯入、混合搜尋與主動告警引擎](2026-12-14-aiposthub-quivr-continuous-ingestion-search-alerts.md)
+- [txtai：整合語意搜尋、RAG 與 AI 工作流的一體化 Python 框架](2026-12-14-aiposthub-txtai-all-in-one-ai-framework.md)
+- [Agent 開發從入門到工程實作：五階段學習路線](2026-12-14-geektime-agent-development-roadmap.md)
+- [MeMo：以專用記憶模型為凍結 LLM 注入知識](2026-12-10-todays-code-memo-memory-as-a-model.md)
+- [Atto：超小型 Embedding 與檢索模型](2026-12-10-largitdata-atto-compact-embedding-models.md)
+- [Stanford CS224W 圖機器學習：GNN 課程與 GraphRAG 自學資源](2026-12-10-aiposthub-stanford-cs224w-graph-machine-learning.md)
 - [Microsoft AI Agents for Beginners：AI 代理開發入門課程](2026-11-26-microsoft-ai-agents-for-beginners.md)
 - [動手學深度學習：中文深度學習教材](2026-11-26-d2l-zh-deep-learning.md)
 - [Machine Learning Systems：機器學習系統工程教材](2026-11-26-mlsysbook-machine-learning-systems.md)
