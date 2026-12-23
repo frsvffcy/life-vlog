@@ -1,11 +1,5 @@
 # 學習
 
-- [教師與家長自製學習遊戲聚合構想及國小教學網站](2026-12-10-iamjerryyang-edtech-learning-resources-aggregator.md)
-- [集魔獸，學自然：國小自然科學互動教學網站](2026-12-10-iamjerryyang-elementary-science-learning-website.md)
-- [電子書下載寶庫：分類索引與多關鍵字搜尋](2026-12-03-zhoulanziyuan-ebook-treasure-chest.md)
-- [最全赚钱投资指南：理財與投資學習路線](2026-12-03-zhoulanziyuan-financial-freedom-guide.md)
-- [自我成長跨領域入門書單：16 個主題各選一本](2026-12-03-wenser2010-cross-disciplinary-book-list.md)
-- [AI 副業賺錢手冊：方法、工具與案例彙整](2026-12-03-xiaomingx-ai-money-maker-handbook.md)
 - [AI 產圖](ai-image/index.md)
 - [AI 產影片](ai-video/index.md)
 - [AI 協作](ai-collaboration/index.md)
@@ -21,3 +15,6 @@
 - [知識管理](knowledge-management/index.md)
 - [前端開發](frontend/index.md)
 - [歷史](history/index.md)
+- [教學資源](teaching-resources/index.md)
+- [理財投資](finance/index.md)
+- [副業創業](side-business/index.md)

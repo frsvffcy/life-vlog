@@ -101,12 +101,6 @@ nav:
           - life-guides/parenting/2026-12-02-prince-floor-childhood-gentleness.md
   - 學習:
       - learning/index.md
-      - learning/2026-12-10-iamjerryyang-edtech-learning-resources-aggregator.md
-      - learning/2026-12-10-iamjerryyang-elementary-science-learning-website.md
-      - learning/2026-12-03-zhoulanziyuan-ebook-treasure-chest.md
-      - learning/2026-12-03-zhoulanziyuan-financial-freedom-guide.md
-      - learning/2026-12-03-wenser2010-cross-disciplinary-book-list.md
-      - learning/2026-12-03-xiaomingx-ai-money-maker-handbook.md
       - AI 產圖:
           - learning/ai-image/index.md
           - learning/ai-image/2026-12-22-adorcc88-japanese-surreal-comic-prompt.md
@@ -190,6 +184,7 @@ nav:
       - 學習方法:
           - learning/study-methods/index.md
           - learning/study-methods/2026-12-22-mapleeekuo-first-principles-thinking.md
+          - learning/study-methods/2026-12-03-wenser2010-cross-disciplinary-book-list.md
           - learning/study-methods/2026-11-30-sam-jiang-ai-course-materials-visual-pdf.md
           - learning/study-methods/2026-11-27-huberman-lab-learning-podcast-recommendations.md
       - 低程式碼開發:
@@ -209,6 +204,7 @@ nav:
       - 知識管理:
           - learning/knowledge-management/index.md
           - learning/knowledge-management/2026-12-14-cxuanai-obsidian-local-knowledge-base.md
+          - learning/knowledge-management/2026-12-03-zhoulanziyuan-ebook-treasure-chest.md
       - 前端開發:
           - learning/frontend/index.md
           - learning/frontend/2026-11-30-falcodestudio-turso-edge-database.md
@@ -218,3 +214,13 @@ nav:
       - 歷史:
           - learning/history/index.md
           - learning/history/2026-12-23-free-com-tw-taiwan-time-machine.md
+      - 教學資源:
+          - learning/teaching-resources/index.md
+          - learning/teaching-resources/2026-12-10-iamjerryyang-edtech-learning-resources-aggregator.md
+          - learning/teaching-resources/2026-12-10-iamjerryyang-elementary-science-learning-website.md
+      - 理財投資:
+          - learning/finance/index.md
+          - learning/finance/2026-12-03-zhoulanziyuan-financial-freedom-guide.md
+      - 副業創業:
+          - learning/side-business/index.md
+          - learning/side-business/2026-12-03-xiaomingx-ai-money-maker-handbook.md

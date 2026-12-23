@@ -39,16 +39,16 @@ tags: [學習, 國小, 自然科學, 教學資源, 互動學習, 親子共學, �
 
 1. 《集魔獸，學自然》網站首頁，展示自然科學主題與互動實驗室入口。
 
-   ![原貼照片 1：集魔獸，學自然網站首頁](../attachments/threads-DgXdkMeDzHb/photo-01.jpg)
+   ![原貼照片 1：集魔獸，學自然網站首頁](../../attachments/threads-DgXdkMeDzHb/photo-01.jpg)
 2. 年級與課本版本選擇畫面，展示三至六年級，以及南一、康軒、翰林版本。
 
-   ![原貼照片 2：自然科學課本版本與年級選擇](../attachments/threads-DgXdkMeDzHb/photo-02.jpg)
+   ![原貼照片 2：自然科學課本版本與年級選擇](../../attachments/threads-DgXdkMeDzHb/photo-02.jpg)
 3. 電路與燈泡互動實驗室畫面，包含電池、燈泡、導體與開關選項。
 
-   ![原貼照片 3：電路與燈泡互動實驗室](../attachments/threads-DgXdkMeDzHb/photo-03.jpg)
+   ![原貼照片 3：電路與燈泡互動實驗室](../../attachments/threads-DgXdkMeDzHb/photo-03.jpg)
 4. 教師與親子資源頁面，展示教師備課資源包及親子居家實驗。
 
-   ![原貼照片 4：教師資源包與親子居家小實驗](../attachments/threads-DgXdkMeDzHb/photo-04.jpg)
+   ![原貼照片 4：教師資源包與親子居家小實驗](../../attachments/threads-DgXdkMeDzHb/photo-04.jpg)
 
 收集時未見影片，未下載影片。
 

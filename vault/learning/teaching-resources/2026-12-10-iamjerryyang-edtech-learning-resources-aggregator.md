@@ -48,7 +48,7 @@ tags: [學習, 教育科技, 教學資源, AI輔助開發, 國小, 特殊教育,
 
 頁面未見 Threads 原貼附加的靜態照片或影片；數學網站連結有一張預覽圖，另存如下。網站小圖示未另外保存。
 
-![連結預覽圖：慢慢把數學玩懂的版本選擇頁面預覽](../attachments/threads-DgXiEtwG4qP/math-site-link-preview.webp)
+![連結預覽圖：慢慢把數學玩懂的版本選擇頁面預覽](../../attachments/threads-DgXiEtwG4qP/math-site-link-preview.webp)
 
 ## 相關筆記
 
