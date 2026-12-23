@@ -1,5 +1,6 @@
 # AI 技術
 
+- [SelfGraph：不用向量資料庫的 AI Agent 知識圖譜記憶](2026-12-23-ethansavemoneydairy-selfgraph.md)
 - [txtai：向量搜尋、圖形與 SQL 一體的開源 embeddings 資料庫](2026-12-23-simplifyinai-txtai-embeddings-database.md)
 - [AutoRAGBench：AI 代理自己設計 RAG 檢索系統](2026-12-23-aiposthub-autoragbench-guide.md)
 - [Hands-On Large Language Models：圖解 LLM 配套 Notebook](2026-12-23-aiposthub-hands-on-llm-guide.md)
