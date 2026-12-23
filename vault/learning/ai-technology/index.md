@@ -1,5 +1,6 @@
 # AI 技術
 
+- [LangChain 與 LangGraph 分工：從工具串接到有狀態代理流程](2026-12-23-aiposthub-langchain-langgraph-guide.md)
 - [微軟 Data Science for Beginners：10 週 20 堂資料科學入門課程](2026-12-23-aiposthub-microsoft-data-science-for-beginners.md)
 - [PageIndex：以階層式目錄與 LLM 推理取代向量檢索的 RAG 引擎](2026-12-22-simplifyinai-pageindex-vectorless-rag.md)
 - [xMemory：以先解耦再聚合的階層式檢索強化 AI Agent 長期記憶](2026-12-22-predev-dario-xmemory-agent-memory.md)
