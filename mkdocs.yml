@@ -215,3 +215,6 @@ nav:
           - learning/frontend/2026-11-26-opencut-open-source-video-editor.md
           - learning/frontend/2026-10-08-claude-interactive-portfolio.md
           - learning/frontend/shaders-webgpu-components.md
+      - 歷史:
+          - learning/history/index.md
+          - learning/history/2026-12-23-free-com-tw-taiwan-time-machine.md
