@@ -2,6 +2,7 @@
 
 ## 最新文章
 
+- 2026-12-23 — [展時：用地圖找附近展覽，還能篩免費](entertainment/exhibitions/2026-12-23-anan-byte-zhan-shi-exhibition-map.md)
 - 2026-12-23 — [板橋天天來熱炒：水蓮、炒飯、鳳梨蝦球](food/banqiao/2026-12-23-yukihsuan923-banqiao-tiantianglai-rechao.md)
 - 2026-12-23 — [AutoRAGBench：AI 代理自己設計 RAG 檢索系統](learning/ai-technology/2026-12-23-aiposthub-autoragbench-guide.md)
 - 2026-12-23 — [藍色筆線台灣城市海報：鋼筆淡彩提示詞](learning/ai-image/2026-12-23-ai-traveler-k-blue-pen-taiwan-poster-prompt.md)
@@ -11,7 +12,6 @@
 - 2026-12-23 — [OpenAI Cookbook 官方實戰食譜庫：RAG、工具呼叫與微調範例](learning/ai-technology/2026-12-23-aiposthub-openai-cookbook-guide.md)
 - 2026-12-23 — [國語遊戲集合站：南一、康軒、翰林三版國語爭霸戰](learning/teaching-resources/2026-12-23-iamjerryyang-chinese-game-hub.md)
 - 2026-12-23 — [北海道冬季地圖清單：66 個景點＋美食＋飯店（在地三年半整理）](travel/japan/2026-12-23-hitomi-life-hokkaido-winter-map-list.md)
-- 2026-12-23 — [曼谷首次自由行：自排行程心得與實用補充（附芭達雅）](travel/thailand/2026-12-23-yooyccc-bangkok-first-trip-guide.md)
 
 ## 分類
 
