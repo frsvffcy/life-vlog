@@ -1,5 +1,6 @@
 # AI 協作
 
+- [語意向量＋AI agent：每週清理規則重複與矛盾，維護 SSOT](2026-12-23-dustin-gmat-semantic-vector-ssot-cleanup.md)
 - [Lauren Tan：讓 AI Agent 可靠交付程式碼的 7 個 Repo 設計原則](2026-12-14-rocco-lauren-tan-ai-agent-reliable-codebase.md)
 - [Lazygit：用終端機 TUI 檢視 AI 產碼差異與管理 Git](2026-12-14-aiposthub-lazygit-terminal-git-ui.md)
 - [Google AI Pro／Ultra 權益與 Agent 工具鏈：Colab、Flow 與雲端額度](2026-12-10-agent-flow-google-ai-plan-toolchain.md)
