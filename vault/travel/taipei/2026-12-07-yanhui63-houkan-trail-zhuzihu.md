@@ -25,13 +25,13 @@ tags: [旅遊, 台北, 北投, 陽明山, 步道, 古道]
 
 以下依原貼順序保存可見的 4 張靜態照片。圖片為從 Threads 載入的影像另存為 WebP，尺寸為 2800 × 3696；原貼中的影片未下載。
 
-![森林步道旁標示雷隱橋與猴崁水圳古道的木牌](../attachments/threads-DeDnrPqFLs6/photo-01.webp)
+![森林步道旁標示雷隱橋與猴崁水圳古道的木牌](../../attachments/threads-DeDnrPqFLs6/photo-01.webp)
 
-![草山觀瀑吊橋與橋上的行人](../attachments/threads-DeDnrPqFLs6/photo-02.webp)
+![草山觀瀑吊橋與橋上的行人](../../attachments/threads-DeDnrPqFLs6/photo-02.webp)
 
-![林間石階步道，畫面下方可見行走者的鞋尖](../attachments/threads-DeDnrPqFLs6/photo-03.webp)
+![林間石階步道，畫面下方可見行走者的鞋尖](../../attachments/threads-DeDnrPqFLs6/photo-03.webp)
 
-![陽光穿過林間樹冠](../attachments/threads-DeDnrPqFLs6/photo-04.webp)
+![陽光穿過林間樹冠](../../attachments/threads-DeDnrPqFLs6/photo-04.webp)
 
 > 圖片來源為 @yanhui63 的 [Threads 原貼文](https://www.threads.com/@yanhui63/post/DeDnrPqFLs6)；圖像原始作者及再散布授權狀態未確認。請以原貼查看完整脈絡。
 

@@ -14,7 +14,7 @@ tags: [生活指南, 健康, 足跟痛, 下背痛, 就醫參考]
 
 @gogomm571 描述走路一段時間後，尤其逛百貨公司或夜市時，腳底後跟及靠近臀部、腰窩處會疼痛；嚴重時痛到不想走路，躺下或坐著彎身較舒服。作者詢問應看神經科、復健科或其他科別。[Threads 原貼文](https://www.threads.com/@gogomm571/post/DaPPCpPmU4Z)
 
-![貼文附圖：背部肌肉示意圖，以綠框標示下背靠近骨盆上緣的區域](../attachments/threads-DaPPCpPmU4Z/main-01.jpg)
+![貼文附圖：背部肌肉示意圖，以綠框標示下背靠近骨盆上緣的區域](../../attachments/threads-DaPPCpPmU4Z/main-01.jpg)
 
 > 圖片取自 @gogomm571 的原貼文附圖，未經編修；圖像原始作者與授權狀態未確認。此圖僅記錄貼文脈絡，不作為醫療判斷依據。
 

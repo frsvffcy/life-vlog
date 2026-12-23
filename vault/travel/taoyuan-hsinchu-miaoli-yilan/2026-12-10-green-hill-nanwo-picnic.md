@@ -35,13 +35,13 @@ tags: [旅遊, 台灣, 苗栗, 通霄, 南窩綠丘, 野餐, 草原, 戶外休�
 重新檢查原貼後確認作者在 2026-12-02 的貼文附有 **4 張靜態照片**。以下按原貼順序保存；圖像內容是視覺描述，不代表已獨立確認拍攝地點或營運狀態。
 
 1. 樹蔭下的草地與休憩座椅  
-   ![南窩綠丘原貼照片 1：樹蔭下的草地與休憩座椅](../attachments/threads-DgcNrldIz95/photo-01.webp)
+   ![南窩綠丘原貼照片 1：樹蔭下的草地與休憩座椅](../../attachments/threads-DgcNrldIz95/photo-01.webp)
 2. 草坡、樹林與天空  
-   ![南窩綠丘原貼照片 2：草坡與遠方樹林](../attachments/threads-DgcNrldIz95/photo-02.webp)
+   ![南窩綠丘原貼照片 2：草坡與遠方樹林](../../attachments/threads-DgcNrldIz95/photo-02.webp)
 3. 遊客坐在草地景觀前  
-   ![南窩綠丘原貼照片 3：遊客在草地景觀前休息](../attachments/threads-DgcNrldIz95/photo-03.webp)
+   ![南窩綠丘原貼照片 3：遊客在草地景觀前休息](../../attachments/threads-DgcNrldIz95/photo-03.webp)
 4. 野餐餐盒與飲品  
-   ![南窩綠丘原貼照片 4：野餐餐盒與飲品](../attachments/threads-DgcNrldIz95/photo-04.webp)
+   ![南窩綠丘原貼照片 4：野餐餐盒與飲品](../../attachments/threads-DgcNrldIz95/photo-04.webp)
 
 留言串中另有其他用戶後續分享的照片；它們不是作者原貼的附件，故未收錄於本筆記。
 
@@ -49,12 +49,12 @@ tags: [旅遊, 台灣, 苗栗, 通霄, 南窩綠丘, 野餐, 草原, 戶外休�
 
 重新檢查[野餐預約頁](https://greenhill0608-web.github.io/picnic-booking/)的完整畫面與頁面內嵌素材後，確認頁面使用了以下靜態圖檔。這些是預約網站的主視覺、背景及預約流程素材，與 Threads 原貼照片分開保存：
 
-- 預約頁主視覺背景：![預約頁主視覺背景](../attachments/threads-DgcNrldIz95/booking-hero-bg.webp)
-- 「綠丘野餐預約」標題圖：![預約頁標題圖](../attachments/threads-DgcNrldIz95/booking-hero-title.webp)
-- 頁面水彩背景：![預約頁水彩背景](../attachments/threads-DgcNrldIz95/booking-page-bg.jpg)
-- 預約加購野餐餐盒照片：![預約頁野餐餐盒素材](../attachments/threads-DgcNrldIz95/booking-addon-meal.jpg)
-- 預約加購餐點照片：![預約頁加購餐點素材](../attachments/threads-DgcNrldIz95/booking-addon-fries.jpg)
-- 預約完成畫面背景：![預約完成畫面背景素材](../attachments/threads-DgcNrldIz95/booking-confirmation-bg.jpg)
+- 預約頁主視覺背景：![預約頁主視覺背景](../../attachments/threads-DgcNrldIz95/booking-hero-bg.webp)
+- 「綠丘野餐預約」標題圖：![預約頁標題圖](../../attachments/threads-DgcNrldIz95/booking-hero-title.webp)
+- 頁面水彩背景：![預約頁水彩背景](../../attachments/threads-DgcNrldIz95/booking-page-bg.jpg)
+- 預約加購野餐餐盒照片：![預約頁野餐餐盒素材](../../attachments/threads-DgcNrldIz95/booking-addon-meal.jpg)
+- 預約加購餐點照片：![預約頁加購餐點素材](../../attachments/threads-DgcNrldIz95/booking-addon-fries.jpg)
+- 預約完成畫面背景：![預約完成畫面背景素材](../../attachments/threads-DgcNrldIz95/booking-confirmation-bg.jpg)
 
 其中加購餐點及預約完成畫面素材是網站程式內嵌的條件式素材，並非初始頁面畫面上都會顯示；保存僅為留存頁面素材，不代表目前仍供應該餐點或加購選項。預約頁未發現影片；本次也未下載影片。
 

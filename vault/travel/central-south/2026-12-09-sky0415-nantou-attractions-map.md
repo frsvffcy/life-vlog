@@ -30,7 +30,7 @@ tags: [旅遊, 南投, 埔里, 日月潭, 景點地圖, 行程, 美食, 住宿]
 
 以下保存 Threads 原貼可見的南投景點地圖圖片。圖片原始檔由作者連結文章的網站提供；未保存文章中的其他圖片或影片。
 
-![南投景點地圖](../attachments/threads-DeO3pQmGQT5/nantou-attractions-map.jpg)
+![南投景點地圖](../../attachments/threads-DeO3pQmGQT5/nantou-attractions-map.jpg)
 
 > 圖片來源：[作者連結文章](https://taiwantour.net/nantou-attractions-map/)中的南投景點地圖主圖，亦顯示於 Threads 原貼。此處保存為 JPEG 副本；圖片作者及再散布授權狀態未確認。
 

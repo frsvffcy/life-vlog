@@ -41,11 +41,11 @@ tags: [旅遊, 宜蘭, 五結, 觀光工廠, 親子景點, 室內景點, 海鮮]
 
 ## 原貼照片（共 3 張）
 
-![海膳特餐：小卷、大蝦、干貝、鮑魚、蛋、魚滷肉飯、魩仔魚焿、XO 醬與金桔茶](../attachments/threads-DhJrEcMiJ3F/01-seafood-set-meal.jpg)
+![海膳特餐：小卷、大蝦、干貝、鮑魚、蛋、魚滷肉飯、魩仔魚焿、XO 醬與金桔茶](../../attachments/threads-DhJrEcMiJ3F/01-seafood-set-meal.jpg)
 
-![飯糰 DIY：使用三角飯糰模具壓製魩仔魚海苔飯](../attachments/threads-DhJrEcMiJ3F/02-rice-ball-diy.jpg)
+![飯糰 DIY：使用三角飯糰模具壓製魩仔魚海苔飯](../../attachments/threads-DhJrEcMiJ3F/02-rice-ball-diy.jpg)
 
-![現壓米仙貝機台操作與成品](../attachments/threads-DhJrEcMiJ3F/03-rice-cracker-press.jpg)
+![現壓米仙貝機台操作與成品](../../attachments/threads-DhJrEcMiJ3F/03-rice-cracker-press.jpg)
 
 > 圖片取自 @sky___0415 原貼輪播（照片含原作者 `taiwantour.info` 浮水印）。續文 `2/2` 與作者回覆留言重複出現的部落格連結預覽卡已排除不另存，改以文字保留連結。
 

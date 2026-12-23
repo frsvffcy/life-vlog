@@ -42,21 +42,21 @@ tags: [旅遊, 親子旅遊, 嬰幼兒, 親子住宿, 飯店, 民宿, 住宿推�
 
 以下保存作者串文及 2026-07-27 補充推薦中可見的 8 張靜態圖片，依貼文順序排列。原串另含影片，未下載。
 
-![寶寶在室內球池玩耍](../attachments/threads-DX5kT_3j9VQ/photo-01.jpg)
+![寶寶在室內球池玩耍](../../attachments/threads-DX5kT_3j9VQ/photo-01.jpg)
 
-![住宿房間內有嬰幼兒玩具](../attachments/threads-DX5kT_3j9VQ/photo-02.jpg)
+![住宿房間內有嬰幼兒玩具](../../attachments/threads-DX5kT_3j9VQ/photo-02.jpg)
 
-![設有兩張大床的客房](../attachments/threads-DX5kT_3j9VQ/photo-03.jpg)
+![設有兩張大床的客房](../../attachments/threads-DX5kT_3j9VQ/photo-03.jpg)
 
-![室內遊戲區的球池與攀爬設施](../attachments/threads-DX5kT_3j9VQ/photo-04.jpg)
+![室內遊戲區的球池與攀爬設施](../../attachments/threads-DX5kT_3j9VQ/photo-04.jpg)
 
-![兒童遊戲區內的電動車道](../attachments/threads-DX5kT_3j9VQ/photo-05.jpg)
+![兒童遊戲區內的電動車道](../../attachments/threads-DX5kT_3j9VQ/photo-05.jpg)
 
-![兒童遊戲區內的電動小車](../attachments/threads-DX5kT_3j9VQ/photo-06.jpg)
+![兒童遊戲區內的電動小車](../../attachments/threads-DX5kT_3j9VQ/photo-06.jpg)
 
-![住宿健身房內的運動器材](../attachments/threads-DX5kT_3j9VQ/photo-07.jpg)
+![住宿健身房內的運動器材](../../attachments/threads-DX5kT_3j9VQ/photo-07.jpg)
 
-![兒童球池遊戲區](../attachments/threads-DX5kT_3j9VQ/photo-08.jpg)
+![兒童球池遊戲區](../../attachments/threads-DX5kT_3j9VQ/photo-08.jpg)
 
 > 圖片來源為 @lin.an.73 的 [Threads 原始串文](https://www.threads.com/@lin.an.73/post/DX5kT_3j9VQ)及其 2026-07-27 補充貼文；平台圖片說明標示「Photo by Lin Zhi An」。圖片原始作者及再散布授權狀態未確認。
 

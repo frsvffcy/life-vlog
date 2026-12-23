@@ -20,17 +20,17 @@ tags: [生活指南, 插畫, 秋日街景, 療癒美感, 視覺收藏]
 
 原貼輪播共 6 張秋日街景插畫，以下依原貼順序保存。Threads 頁面未顯示 AI 內容標示，也未說明生成工具、提示詞或原始作品作者；因此不將作品判定為 AI 生成，也不把畫面中的店景當成真實地點或旅遊資訊。
 
-![秋日街景插畫 1：黃葉下的綠色書店、腳踏車與花盆](../attachments/threads-DgMWYluE4BE/01-autumn-green-bookshop.webp)
+![秋日街景插畫 1：黃葉下的綠色書店、腳踏車與花盆](../../attachments/threads-DgMWYluE4BE/01-autumn-green-bookshop.webp)
 
-![秋日街景插畫 2：紅磚建築旁的綠色店面與落葉街道](../attachments/threads-DgMWYluE4BE/02-autumn-brick-bookshop.webp)
+![秋日街景插畫 2：紅磚建築旁的綠色店面與落葉街道](../../attachments/threads-DgMWYluE4BE/02-autumn-brick-bookshop.webp)
 
-![秋日街景插畫 3：黃綠色店面、書窗與明亮的秋日樹影](../attachments/threads-DgMWYluE4BE/03-autumn-yellow-bookshop.webp)
+![秋日街景插畫 3：黃綠色店面、書窗與明亮的秋日樹影](../../attachments/threads-DgMWYluE4BE/03-autumn-yellow-bookshop.webp)
 
-![秋日街景插畫 4：薄荷綠書店與磚造街屋，地面鋪滿黃葉](../attachments/threads-DgMWYluE4BE/04-autumn-pale-green-bookshop.webp)
+![秋日街景插畫 4：薄荷綠書店與磚造街屋，地面鋪滿黃葉](../../attachments/threads-DgMWYluE4BE/04-autumn-pale-green-bookshop.webp)
 
-![秋日街景插畫 5：淺色書店、綠色門窗、盆栽與停靠的腳踏車](../attachments/threads-DgMWYluE4BE/05-autumn-bookshop-front.webp)
+![秋日街景插畫 5：淺色書店、綠色門窗、盆栽與停靠的腳踏車](../../attachments/threads-DgMWYluE4BE/05-autumn-bookshop-front.webp)
 
-![秋日街景插畫 6：綠色書店與秋葉、花盆及街邊腳踏車](../attachments/threads-DgMWYluE4BE/06-autumn-bookshop-street.webp)
+![秋日街景插畫 6：綠色書店與秋葉、花盆及街邊腳踏車](../../attachments/threads-DgMWYluE4BE/06-autumn-bookshop-street.webp)
 
 > 圖片取自 @cenelaine 的 Threads 原貼文，按輪播順序保存。頁面顯示發文者為陳依岑，但未確認其是否為插畫原作者；圖片轉載與使用權利亦未另行查證。
 

@@ -24,11 +24,11 @@ tags: [旅遊, 台北, 內湖, 步道, 瀑布, 自然散策]
 
 以下保存原貼可見的 3 張靜態照片；照片依來源順序排列。此處為從 Threads 頁面擷取的 WebP 副本，可能低於平台原始畫質，並裁去頁面留白；貼文中的影片未下載。
 
-![樹蔭溪谷中的巨石與溪流](../attachments/threads-DeCItXXD0n2/photo-01.webp)
+![樹蔭溪谷中的巨石與溪流](../../attachments/threads-DeCItXXD0n2/photo-01.webp)
 
-![大溝溪周邊草地、溪流與山景](../attachments/threads-DeCItXXD0n2/photo-02.webp)
+![大溝溪周邊草地、溪流與山景](../../attachments/threads-DeCItXXD0n2/photo-02.webp)
 
-![沿溪草地步道與河道](../attachments/threads-DeCItXXD0n2/photo-03.webp)
+![沿溪草地步道與河道](../../attachments/threads-DeCItXXD0n2/photo-03.webp)
 
 > 圖片來源為 @kuyou.food 的原貼文附圖；圖像原始作者及再散布授權狀態未確認。請以原貼文查看完整脈絡，並勿將網友分享視為即時路況或官方指引。
 

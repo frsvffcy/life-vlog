@@ -31,7 +31,7 @@ tags: [旅遊, 嘉義, 阿里山, 親子旅遊, 交通規劃, 自駕, 大眾運�
 
 保存原貼的一張四象限交通資訊圖（JPEG，2400 × 1792）。圖中以「自駕／包車或大眾運輸」及「進或不進園區」分成四種行程類型：
 
-![阿里山自駕／包車與大眾運輸、進園區與不進園區的四象限行程比較圖](../attachments/threads-Debb07LlISc/photo-01.jpg)
+![阿里山自駕／包車與大眾運輸、進園區與不進園區的四象限行程比較圖](../../attachments/threads-Debb07LlISc/photo-01.jpg)
 
 > 圖片來源為 @jason_ddady 的 [Threads 原貼文](https://www.threads.com/@jason_ddady/post/Debb07LlISc)。圖片署名「@Jason爸爸」；原始作者及再散布授權狀態未確認。
 

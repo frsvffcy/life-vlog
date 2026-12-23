@@ -48,32 +48,32 @@ tags: [旅遊, 日本, 沖繩, 石垣島, 八重山群島, 交通, 購物, 美�
 
 1. 飛機與海平線
 
-   ![石垣島原貼照片 1：飛機窗外的海與地平線](../attachments/threads-DgcNyDkI4gN/photo-01.jpg)
+   ![石垣島原貼照片 1：飛機窗外的海與地平線](../../attachments/threads-DgcNyDkI4gN/photo-01.jpg)
 2. 義式冰淇淋
 
-   ![石垣島原貼照片 2：義式冰淇淋](../attachments/threads-DgcNyDkI4gN/photo-02.jpg)
+   ![石垣島原貼照片 2：義式冰淇淋](../../attachments/threads-DgcNyDkI4gN/photo-02.jpg)
 3. 「えいこ鮮魚店」生魚片與餐點
 
-   ![石垣島原貼照片 3：作者分享えいこ鮮魚店生魚片與餐點](../attachments/threads-DgcNyDkI4gN/photo-03.jpg)
+   ![石垣島原貼照片 3：作者分享えいこ鮮魚店生魚片與餐點](../../attachments/threads-DgcNyDkI4gN/photo-03.jpg)
 4. 電動滑板車
 
-   ![石垣島原貼照片 4：電動滑板車](../attachments/threads-DgcNyDkI4gN/photo-04.jpg)
+   ![石垣島原貼照片 4：電動滑板車](../../attachments/threads-DgcNyDkI4gN/photo-04.jpg)
 5. 海灘穿搭
 
-   ![石垣島原貼照片 5：海灘與穿搭](../attachments/threads-DgcNyDkI4gN/photo-05.jpg)
+   ![石垣島原貼照片 5：海灘與穿搭](../../attachments/threads-DgcNyDkI4gN/photo-05.jpg)
 6. 海灣景色
 
-   ![石垣島原貼照片 6：海灣與島嶼景色](../attachments/threads-DgcNyDkI4gN/photo-06.jpg)
+   ![石垣島原貼照片 6：海灣與島嶼景色](../../attachments/threads-DgcNyDkI4gN/photo-06.jpg)
 7. 紫薯點心與店面
 
-   ![石垣島原貼照片 7：作者手持紫薯點心，背景為店面](../attachments/threads-DgcNyDkI4gN/photo-07.jpg)
+   ![石垣島原貼照片 7：作者手持紫薯點心，背景為店面](../../attachments/threads-DgcNyDkI4gN/photo-07.jpg)
 8. 牛奶店與店內陳列
 
-   ![石垣島原貼照片 8：牛奶店內的招牌與商品](../attachments/threads-DgcNyDkI4gN/photo-08.jpg)
+   ![石垣島原貼照片 8：牛奶店內的招牌與商品](../../attachments/threads-DgcNyDkI4gN/photo-08.jpg)
 
 另保存作者置頂住宿回覆中的一張附圖，獨立標示以免和原貼混淆：
 
-![作者置頂住宿回覆附圖：一桌自助餐式餐點](../attachments/threads-DgcNyDkI4gN/author-pinned-reply-photo-01.jpg)
+![作者置頂住宿回覆附圖：一桌自助餐式餐點](../../attachments/threads-DgcNyDkI4gN/author-pinned-reply-photo-01.jpg)
 
 收集時未見影片，未下載影片。
 

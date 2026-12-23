@@ -22,22 +22,22 @@ tags: [旅遊, 台北, 中正區, 公館, 小觀音山, 木棧道, 親子, 無�
 
 ## 留言補充
 
-- 有留言者表示家人使用輪椅，希望帶母親出遊；作者回覆推薦此處，並另提到內洞森林遊樂區。這是作者個人回覆，不代表輪椅通行條件已經核實。可參考[內洞國家森林遊樂區筆記](2026-12-09-qqhairqq-neidong-waterfall.md)，但相關無障礙資訊仍應另行確認。
+- 有留言者表示家人使用輪椅，希望帶母親出遊；作者回覆推薦此處，並另提到內洞森林遊樂區。這是作者個人回覆，不代表輪椅通行條件已經核實。可參考[內洞國家森林遊樂區筆記](../new-taipei-keelung/2026-12-09-qqhairqq-neidong-waterfall.md)，但相關無障礙資訊仍應另行確認。
 - 另一位留言者詢問地點，作者回覆「小觀音山木棧道」。
 
 ## 貼文圖片
 
 以下依 Threads 原貼順序保存 5 張靜態照片，皆為 JPEG；原貼另含約 2 分 32 秒影片，未下載。
 
-![林蔭環繞、欄杆完整的木棧道](../attachments/threads-DehVOD6Eghc/photo-01.jpg)
+![林蔭環繞、欄杆完整的木棧道](../../attachments/threads-DehVOD6Eghc/photo-01.jpg)
 
-![樹蔭下轉折的木棧道與斜坡路段](../attachments/threads-DehVOD6Eghc/photo-02.jpg)
+![樹蔭下轉折的木棧道與斜坡路段](../../attachments/threads-DehVOD6Eghc/photo-02.jpg)
 
-![木棧道連接草地與城市建築的景象](../attachments/threads-DehVOD6Eghc/photo-03.jpg)
+![木棧道連接草地與城市建築的景象](../../attachments/threads-DehVOD6Eghc/photo-03.jpg)
 
-![木棧道旁的休息平台及休憩民眾](../attachments/threads-DehVOD6Eghc/photo-04.jpg)
+![木棧道旁的休息平台及休憩民眾](../../attachments/threads-DehVOD6Eghc/photo-04.jpg)
 
-![木棧道鄰近高架道路與城市景觀](../attachments/threads-DehVOD6Eghc/photo-05.jpg)
+![木棧道鄰近高架道路與城市景觀](../../attachments/threads-DehVOD6Eghc/photo-05.jpg)
 
 > 圖片依序保存自 @pep0211 的 [Threads 原貼文](https://www.threads.com/@pep0211/post/DehVOD6Eghc)；平台圖片說明標示「Photo by 可大王」，圖片上可見 Myjourney.tw Blog 浮水印。圖片原始作者及再散布授權狀態未確認。
 

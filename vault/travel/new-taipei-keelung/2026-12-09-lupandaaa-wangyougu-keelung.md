@@ -24,13 +24,13 @@ tags: [旅遊, 基隆, 八斗子, 望幽谷, 健行, 海景]
 
 以下保存 Threads 原貼中的 4 張靜態照片，依貼文順序排列。原貼另含 1 段影片，未下載。
 
-![望幽谷步道階梯沿海岸山坡下行](../attachments/threads-DeTT73EExS1/photo-01.webp)
+![望幽谷步道階梯沿海岸山坡下行](../../attachments/threads-DeTT73EExS1/photo-01.webp)
 
-![草坡山谷步道與海上的基隆嶼](../attachments/threads-DeTT73EExS1/photo-02.webp)
+![草坡山谷步道與海上的基隆嶼](../../attachments/threads-DeTT73EExS1/photo-02.webp)
 
-![山坡、港灣與市區景觀](../attachments/threads-DeTT73EExS1/photo-03.webp)
+![山坡、港灣與市區景觀](../../attachments/threads-DeTT73EExS1/photo-03.webp)
 
-![兩側綠坡環繞的望幽谷步道](../attachments/threads-DeTT73EExS1/photo-04.webp)
+![兩側綠坡環繞的望幽谷步道](../../attachments/threads-DeTT73EExS1/photo-04.webp)
 
 > 圖片來源為 @lupandaaa 的 [Threads 原貼文](https://www.threads.com/@lupandaaa/post/DeTT73EExS1)；Threads 圖片說明標示「趙先生吃飯」。此處保存的是從 Threads 頁面載入的 WebP 副本；原始圖片作者及再散布授權狀態未確認。作者連結文章中的其他圖片未保存。
 

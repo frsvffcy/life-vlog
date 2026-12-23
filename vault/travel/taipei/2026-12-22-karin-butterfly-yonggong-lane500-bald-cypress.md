@@ -30,17 +30,17 @@ tags: [旅遊, 台北, 士林, 落羽松, 冬季限定, 步道, 陽明山]
 
 原貼 `1/2` 輪播包含 5 張實拍照片與 1 段約 23.5 秒的短影片（第 2 項）。以下全數保存（已裁除黑邊），未見廣告或無關圖片。
 
-![輪播 1：菁礐溪畔護欄步道與落羽松林](../attachments/threads-DhCG4Akkvme/01-trail-bridge.jpg)
+![輪播 1：菁礐溪畔護欄步道與落羽松林](../../attachments/threads-DhCG4Akkvme/01-trail-bridge.jpg)
 
-![輪播 2（影片約第 3 秒截圖）：從步道護欄望向溪谷與落羽松林](../attachments/threads-DhCG4Akkvme/02-video-trail-view.jpg)
+![輪播 2（影片約第 3 秒截圖）：從步道護欄望向溪谷與落羽松林](../../attachments/threads-DhCG4Akkvme/02-video-trail-view.jpg)
 
-![輪播 3：落羽松林與溪畔小徑全景](../attachments/threads-DhCG4Akkvme/03-cypress-woods.jpg)
+![輪播 3：落羽松林與溪畔小徑全景](../../attachments/threads-DhCG4Akkvme/03-cypress-woods.jpg)
 
-![輪播 4：步道上散步的遊客與兩側林景](../attachments/threads-DhCG4Akkvme/04-trail-walkway.jpg)
+![輪播 4：步道上散步的遊客與兩側林景](../../attachments/threads-DhCG4Akkvme/04-trail-walkway.jpg)
 
-![輪播 5：回望落羽松林與藍天白雲](../attachments/threads-DhCG4Akkvme/05-landscape-view.jpg)
+![輪播 5：回望落羽松林與藍天白雲](../../attachments/threads-DhCG4Akkvme/05-landscape-view.jpg)
 
-![輪播 6：石橋階梯與高聳落羽松群](../attachments/threads-DhCG4Akkvme/06-bridge-cypress.jpg)
+![輪播 6：石橋階梯與高聳落羽松群](../../attachments/threads-DhCG4Akkvme/06-bridge-cypress.jpg)
 
 ## 來源與限制
 

@@ -23,7 +23,7 @@ tags: [旅遊, 台北, 新北, 大台北, 捷運, 公車, 登山, 步道]
 
 以下保存原貼中的 1 張靜態地圖圖卡（JPEG，720 × 948）。原貼未見影片。
 
-![大台北捷運登山地圖，以捷運路線及轉乘資訊標示周邊步道與山名](../attachments/threads-DeN93u7EjGT/mrt-hiking-map.jpg)
+![大台北捷運登山地圖，以捷運路線及轉乘資訊標示周邊步道與山名](../../attachments/threads-DeN93u7EjGT/mrt-hiking-map.jpg)
 
 > 圖片來源為 @jasonduh88 的 [Threads 原貼文](https://www.threads.com/@jasonduh88/post/DeN93u7EjGT)；貼文圖片說明標示「Photo by Jason Duh」。圖片作者及再散布授權狀態未確認。
 

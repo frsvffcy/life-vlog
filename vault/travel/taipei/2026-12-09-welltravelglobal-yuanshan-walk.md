@@ -29,13 +29,13 @@ tags: [旅遊, 台北, 圓山, 步行行程, 雨天備案, 植物園, 古蹟, �
 
 以下依原貼順序保存 4 張靜態圖片，均為 JPEG、640 × 360。原貼另連結一支 YouTube 影片，未下載影片。
 
-![撐傘旅人走過林安泰古厝旁的紅磚牆](../attachments/threads-DeggJGYjyO/photo-01.jpg)
+![撐傘旅人走過林安泰古厝旁的紅磚牆](../../attachments/threads-DeggJGYjyO/photo-01.jpg)
 
-![旅人在玻璃溫室內行走，玻璃上有水氣](../attachments/threads-DeggJGYjyO/photo-02.jpg)
+![旅人在玻璃溫室內行走，玻璃上有水氣](../../attachments/threads-DeggJGYjyO/photo-02.jpg)
 
-![CAFE ACME 北美館店的松露嫩蛋三明治，圖片文字標示價格 220 元](../attachments/threads-DeggJGYjyO/photo-03.jpg)
+![CAFE ACME 北美館店的松露嫩蛋三明治，圖片文字標示價格 220 元](../../attachments/threads-DeggJGYjyO/photo-03.jpg)
 
-![旅人在綠意環繞的室內植物展區漫步](../attachments/threads-DeggJGYjyO/photo-04.jpg)
+![旅人在綠意環繞的室內植物展區漫步](../../attachments/threads-DeggJGYjyO/photo-04.jpg)
 
 > 圖片來源為 @welltravel.global 的 [Threads 原貼文](https://www.threads.com/@welltravel.global/post/DeggJGYjyO-)；平台圖片說明標示「Photo by Well Travel」。圖片原始作者及再散布授權狀態未確認。
 

@@ -18,11 +18,11 @@ tags: [旅遊, 新北, 烏來, 溫泉, 湯屋]
 
 以下保存原貼中的 3 張靜態圖片，依貼文順序排列。
 
-![烏來璞石溫泉的石砌露天湯池與山景](../attachments/threads-DeTftAoD9FG/photo-01.webp)
+![烏來璞石溫泉的石砌露天湯池與山景](../../attachments/threads-DeTftAoD9FG/photo-01.webp)
 
-![附湯池的室內湯屋與休息空間](../attachments/threads-DeTftAoD9FG/photo-02.webp)
+![附湯池的室內湯屋與休息空間](../../attachments/threads-DeTftAoD9FG/photo-02.webp)
 
-![烏來璞石溫泉的戶外景觀池](../attachments/threads-DeTftAoD9FG/photo-03.webp)
+![烏來璞石溫泉的戶外景觀池](../../attachments/threads-DeTftAoD9FG/photo-03.webp)
 
 > 圖片來源為 @roy_letsgo 的 [Threads 原貼文](https://www.threads.com/@roy_letsgo/post/DeTftAoD9FG)；Threads 圖片說明標示 Roy Cheng 出發吧羅伊。此處保存的是從 Threads 頁面載入的 WebP 副本；原始圖片作者及再散布授權狀態未確認。
 

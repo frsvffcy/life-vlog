@@ -36,32 +36,42 @@ nav:
           - food/banqiao/2025-11-05-banqiao-local-food-contest.md
   - 旅遊:
       - travel/index.md
-      - travel/2026-12-22-karin-butterfly-yonggong-lane500-bald-cypress.md
-      - travel/2026-12-22-sky0415-siho-aquatic-tourism-factory-yilan.md
-      - travel/2026-12-10-corr1029-tongmeng-farm-miaoli.md
-      - travel/2026-12-10-vicki-sun-taipingshan-route-and-bongbong-train.md
-      - travel/2026-12-10-yuhsin-liu-ishigaki-trip-notes.md
-      - travel/2026-12-10-green-hill-nanwo-picnic.md
-      - travel/2026-12-10-dribs-drabs-sheipa-farm-stay.md
-      - travel/2026-12-10-fattsai-okinawa-2026-complete-guide.md
-      - travel/2026-12-10-jason-ddady-alishan-transport.md
-      - travel/2026-12-09-alexw0425-taipei-hidden-spots-part3.md
-      - travel/2026-12-09-linan73-family-friendly-stays.md
-      - travel/2026-12-09-pep0211-gongguan-xiaoguanyin-boardwalk.md
-      - travel/2026-12-09-welltravelglobal-yuanshan-walk.md
-      - travel/2026-12-09-jasonduh88-taipei-mrt-hiking-map.md
-      - travel/2026-12-09-jsimplelife-hengling-old-trail.md
-      - travel/2026-12-09-sky0415-nantou-attractions-map.md
-      - travel/2026-12-09-qqhairqq-neidong-waterfall.md
-      - travel/2026-12-09-lupandaaa-wangyougu-keelung.md
-      - travel/2026-12-09-roy-letsgo-wulai-pushi-hot-spring.md
-      - travel/2026-12-08-yoch2026-caoling-trail.md
-      - travel/2026-12-07-beckey0220-yuanei-creek.md
-      - travel/2026-12-07-yanhui63-houkan-trail-zhuzihu.md
-      - travel/2026-12-07-kuyou-food-dagouxi-yuanzue-waterfall.md
-      - 台北・信義:
-          - travel/taipei-xinyi/index.md
-          - travel/taipei-xinyi/2026-10-04-yongchunpi-wetland-park.md
+      - 台北:
+          - travel/taipei/index.md
+          - travel/taipei/2026-12-22-karin-butterfly-yonggong-lane500-bald-cypress.md
+          - travel/taipei/2026-12-09-welltravelglobal-yuanshan-walk.md
+          - travel/taipei/2026-12-09-pep0211-gongguan-xiaoguanyin-boardwalk.md
+          - travel/taipei/2026-12-09-jsimplelife-hengling-old-trail.md
+          - travel/taipei/2026-12-09-jasonduh88-taipei-mrt-hiking-map.md
+          - travel/taipei/2026-12-09-alexw0425-taipei-hidden-spots-part3.md
+          - travel/taipei/2026-12-07-yanhui63-houkan-trail-zhuzihu.md
+          - travel/taipei/2026-12-07-kuyou-food-dagouxi-yuanzue-waterfall.md
+          - travel/taipei/2026-10-04-yongchunpi-wetland-park.md
+      - 新北與基隆:
+          - travel/new-taipei-keelung/index.md
+          - travel/new-taipei-keelung/2026-12-09-roy-letsgo-wulai-pushi-hot-spring.md
+          - travel/new-taipei-keelung/2026-12-09-qqhairqq-neidong-waterfall.md
+          - travel/new-taipei-keelung/2026-12-09-lupandaaa-wangyougu-keelung.md
+          - travel/new-taipei-keelung/2026-12-08-yoch2026-caoling-trail.md
+      - 桃竹苗宜:
+          - travel/taoyuan-hsinchu-miaoli-yilan/index.md
+          - travel/taoyuan-hsinchu-miaoli-yilan/2026-12-22-sky0415-siho-aquatic-tourism-factory-yilan.md
+          - travel/taoyuan-hsinchu-miaoli-yilan/2026-12-10-vicki-sun-taipingshan-route-and-bongbong-train.md
+          - travel/taoyuan-hsinchu-miaoli-yilan/2026-12-10-green-hill-nanwo-picnic.md
+          - travel/taoyuan-hsinchu-miaoli-yilan/2026-12-10-dribs-drabs-sheipa-farm-stay.md
+          - travel/taoyuan-hsinchu-miaoli-yilan/2026-12-10-corr1029-tongmeng-farm-miaoli.md
+          - travel/taoyuan-hsinchu-miaoli-yilan/2026-12-07-beckey0220-yuanei-creek.md
+      - 中南部:
+          - travel/central-south/index.md
+          - travel/central-south/2026-12-10-jason-ddady-alishan-transport.md
+          - travel/central-south/2026-12-09-sky0415-nantou-attractions-map.md
+      - 日本:
+          - travel/japan/index.md
+          - travel/japan/2026-12-10-yuhsin-liu-ishigaki-trip-notes.md
+          - travel/japan/2026-12-10-fattsai-okinawa-2026-complete-guide.md
+      - 住宿推薦:
+          - travel/stays/index.md
+          - travel/stays/2026-12-09-linan73-family-friendly-stays.md
   - 娛樂:
       - entertainment/index.md
       - 紀錄片:
@@ -87,18 +97,22 @@ nav:
           - entertainment/ai-interactive-games/2026-12-01-lunly-before-spring-ai-dating-simulator.md
   - 生活指南:
       - life-guides/index.md
-      - life-guides/2026-12-14-cenelaine-autumn-healing-street-illustrations.md
-      - life-guides/2026-12-03-gogomm571-walking-pain-thread.md
-      - life-guides/2026-12-02-iris-wan-wan-xiaogou-qianqian-book-review.md
-      - life-guides/2026-11-28-high-value-life-guide-online-reader.md
       - 健康資訊:
           - life-guides/health/index.md
           - life-guides/health/2026-12-14-nihaixia-tcm-agent-skill-learning-resource.md
+          - life-guides/health/2026-12-03-gogomm571-walking-pain-thread.md
       - 親子教養:
           - life-guides/parenting/index.md
+          - life-guides/parenting/2026-12-02-prince-floor-childhood-gentleness.md
+          - life-guides/parenting/2026-12-02-iris-wan-wan-xiaogou-qianqian-book-review.md
           - life-guides/parenting/2026-12-02-hsiung-patricia-eight-lessons-for-daughters.md
           - life-guides/parenting/2026-12-02-carryliu-growing-child-parent-communication.md
-          - life-guides/parenting/2026-12-02-prince-floor-childhood-gentleness.md
+      - 生活決策:
+          - life-guides/life-decisions/index.md
+          - life-guides/life-decisions/2026-11-28-high-value-life-guide-online-reader.md
+      - 生活美學:
+          - life-guides/life-aesthetics/index.md
+          - life-guides/life-aesthetics/2026-12-14-cenelaine-autumn-healing-street-illustrations.md
   - 學習:
       - learning/index.md
       - AI 產圖:

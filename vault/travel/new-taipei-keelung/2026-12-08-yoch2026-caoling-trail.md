@@ -20,7 +20,7 @@ tags: [旅遊, 台灣, 東北角, 健行, 古道, 芒花]
 
 圖卡上方寫「不走重複路」，但路線總覽和折返說明又標示原路折返；實際路線是否有不同走法，圖文說法不一致，行前應再查核。
 
-![草嶺古道大里線資訊圖卡，整理路線、距離與時間、啞口及桃源谷稜線景點、折返建議和裝備](../attachments/threads-DeVoOi-IIqb/route-infographic.webp)
+![草嶺古道大里線資訊圖卡，整理路線、距離與時間、啞口及桃源谷稜線景點、折返建議和裝備](../../attachments/threads-DeVoOi-IIqb/route-infographic.webp)
 
 > 圖片取自 @yoch2026 的原貼；圖面署名「阿財開心地圖」，Threads 圖片說明標示 Langlang Capital。此處保存的是從 Threads 頁面載入的 WebP 副本（1122 × 1402）；再散布授權狀態未確認。
 

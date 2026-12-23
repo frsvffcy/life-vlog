@@ -40,7 +40,7 @@ tags: [旅遊, 台灣, 苗栗, 童萌農場, 親子旅遊, 動物農場, 動物�
 
 ### 原貼靜態照片
 
-![原貼照片 1：童萌農場內的山羊](../attachments/threads-DgZM4_kDy-1/photo-01.jpg)
+![原貼照片 1：童萌農場內的山羊](../../attachments/threads-DgZM4_kDy-1/photo-01.jpg)
 
 ### 留言附圖
 
@@ -48,13 +48,13 @@ tags: [旅遊, 台灣, 苗栗, 童萌農場, 親子旅遊, 動物農場, 動物�
 
 1. 頁面署名為「仙龍 彭」的水禽照片。
 
-   ![留言附圖 1：水池中的白色水禽，頁面署名為仙龍彭](../attachments/threads-DgZM4_kDy-1/comment-photo-01.jpg)
+   ![留言附圖 1：水池中的白色水禽，頁面署名為仙龍彭](../../attachments/threads-DgZM4_kDy-1/comment-photo-01.jpg)
 2. 頁面署名為「理性&感性咖啡館」的親子與羊隻照片。
 
-   ![留言附圖 2：孩童在羊群互動區餵羊，頁面署名為理性與感性咖啡館](../attachments/threads-DgZM4_kDy-1/comment-photo-02.jpg)
+   ![留言附圖 2：孩童在羊群互動區餵羊，頁面署名為理性與感性咖啡館](../../attachments/threads-DgZM4_kDy-1/comment-photo-02.jpg)
 3. 頁面署名為「@zzzz.56718」的羊隻與零食活動宣傳圖。
 
-   ![留言附圖 3：羊隻與零食贈送活動宣傳圖，屬貼文當時資訊](../attachments/threads-DgZM4_kDy-1/comment-photo-03.jpg)
+   ![留言附圖 3：羊隻與零食贈送活動宣傳圖，屬貼文當時資訊](../../attachments/threads-DgZM4_kDy-1/comment-photo-03.jpg)
 
 另有 9 支原貼影片及留言中的 1 個影片播放器，本次均未下載。
 

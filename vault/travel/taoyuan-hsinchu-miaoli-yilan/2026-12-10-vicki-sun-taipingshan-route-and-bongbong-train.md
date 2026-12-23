@@ -58,34 +58,34 @@ tags: [旅遊, 台灣, 宜蘭, 太平山, 翠峰湖, 蹦蹦車, 見晴懷古步�
 
 1. 太平山一日攻略封面，翠峰湖景色。
 
-   ![原貼照片 1：太平山一日攻略封面與翠峰湖](../attachments/threads-DgZW6-PEoSa/photo-01.jpg)
+   ![原貼照片 1：太平山一日攻略封面與翠峰湖](../../attachments/threads-DgZW6-PEoSa/photo-01.jpg)
 2. 一日行程表：太平山莊、翠峰湖、蹦蹦車與茂興步道、見晴步道、鳩之澤。
 
-   ![原貼照片 2：太平山一日行程與停留時間](../attachments/threads-DgZW6-PEoSa/photo-02.jpg)
+   ![原貼照片 2：太平山一日行程與停留時間](../../attachments/threads-DgZW6-PEoSa/photo-02.jpg)
 3. 太平山莊蹦蹦車購票提醒。
 
-   ![原貼照片 3：太平山莊蹦蹦車購票資訊](../attachments/threads-DgZW6-PEoSa/photo-03.jpg)
+   ![原貼照片 3：太平山莊蹦蹦車購票資訊](../../attachments/threads-DgZW6-PEoSa/photo-03.jpg)
 4. 翠峰湖景色及作者建議的步道時間。
 
-   ![原貼照片 4：翠峰湖與環山步道、觀景平台時間](../attachments/threads-DgZW6-PEoSa/photo-04.jpg)
+   ![原貼照片 4：翠峰湖與環山步道、觀景平台時間](../../attachments/threads-DgZW6-PEoSa/photo-04.jpg)
 5. 蹦蹦車與茂興懷舊步道走訪資訊。
 
-   ![原貼照片 5：蹦蹦車及茂興懷舊步道行程](../attachments/threads-DgZW6-PEoSa/photo-05.jpg)
+   ![原貼照片 5：蹦蹦車及茂興懷舊步道行程](../../attachments/threads-DgZW6-PEoSa/photo-05.jpg)
 6. 見晴懷古步道的青苔鐵道與步行時間。
 
-   ![原貼照片 6：見晴懷古步道青苔鐵道](../attachments/threads-DgZW6-PEoSa/photo-06.jpg)
+   ![原貼照片 6：見晴懷古步道青苔鐵道](../../attachments/threads-DgZW6-PEoSa/photo-06.jpg)
 7. 鳩之澤溫泉與煮蛋體驗。
 
-   ![原貼照片 7：鳩之澤溫泉煮蛋體驗](../attachments/threads-DgZW6-PEoSa/photo-07.jpg)
+   ![原貼照片 7：鳩之澤溫泉煮蛋體驗](../../attachments/threads-DgZW6-PEoSa/photo-07.jpg)
 8. 景點間車程參考與作者合照。
 
-   ![原貼照片 8：太平山景點車程參考](../attachments/threads-DgZW6-PEoSa/photo-08.jpg)
+   ![原貼照片 8：太平山景點車程參考](../../attachments/threads-DgZW6-PEoSa/photo-08.jpg)
 9. 作者的行前提醒：早到、先安排翠峰湖、帶雨具與防滑鞋、預留彈性。
 
-   ![原貼照片 9：太平山行前提醒](../attachments/threads-DgZW6-PEoSa/photo-09.jpg)
+   ![原貼照片 9：太平山行前提醒](../../attachments/threads-DgZW6-PEoSa/photo-09.jpg)
 10. 貼文結尾圖：森林鐵道與收藏路線的文字。
 
-    ![原貼照片 10：森林鐵道與太平山行程結尾圖](../attachments/threads-DgZW6-PEoSa/photo-10.jpg)
+    ![原貼照片 10：森林鐵道與太平山行程結尾圖](../../attachments/threads-DgZW6-PEoSa/photo-10.jpg)
 
 收集時未見影片，未下載影片。
 

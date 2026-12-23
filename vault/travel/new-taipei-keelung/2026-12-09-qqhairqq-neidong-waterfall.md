@@ -24,13 +24,13 @@ tags: [旅遊, 新北, 烏來, 內洞, 瀑布, 森林步道, 親子]
 
 以下保存 Threads 原貼中的 4 張靜態圖片，依貼文順序排列。原貼另含 1 段影片，未下載；作者連結文章中的其他圖片也未保存。
 
-![內洞林蔭步道與欄杆](../attachments/threads-DeUL7HyAXEh/photo-01.webp)
+![內洞林蔭步道與欄杆](../../attachments/threads-DeUL7HyAXEh/photo-01.webp)
 
-![烏來景點一日遊路線圖卡，標示內洞國家森林遊樂區等景點](../attachments/threads-DeUL7HyAXEh/photo-02.webp)
+![烏來景點一日遊路線圖卡，標示內洞國家森林遊樂區等景點](../../attachments/threads-DeUL7HyAXEh/photo-02.webp)
 
-![山林環繞的溪流與水潭](../attachments/threads-DeUL7HyAXEh/photo-03.webp)
+![山林環繞的溪流與水潭](../../attachments/threads-DeUL7HyAXEh/photo-03.webp)
 
-![林間瀑布與溪流](../attachments/threads-DeUL7HyAXEh/photo-04.webp)
+![林間瀑布與溪流](../../attachments/threads-DeUL7HyAXEh/photo-04.webp)
 
 > 圖片來源為 @qqhair_qq 的 [Threads 原貼文](https://www.threads.com/@qqhair_qq/post/DeUL7HyAXEh)；Threads 圖片說明標示「捲捲頭。品味生活」。此處保存的是從 Threads 頁面載入的 WebP 副本；原始圖片作者及再散布授權狀態未確認。
 
