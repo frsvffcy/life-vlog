@@ -26,6 +26,13 @@ tags: [AI技術, DeepTutor, AI學習, RAG, 開源]
 
 系統需求：Python 3.11–3.14，網頁前端需 Node.js 22 LTS。第一次先用 Docker 體驗完整介面，init 時選預設引擎即可；多使用者模式預設關閉，開啟前先評估資料隱私與權限。
 
+## 官方文件補充（2026-12-23 核對）
+
+- 完整 Docker 指令：`docker run --rm --name deeptutor -p 127.0.0.1:3782:3782 -v deeptutor-data:/app/data ghcr.io/hkuds/deeptutor:latest`；只開 3782 就好（8001 後端在容器內轉發，不用另外映射）。
+- 設定、API key、記憶與知識庫都存在 deeptutor-data volume，刪容器不會消失。
+- 第一次開啟後還要在 Settings 設定模型供應商（自備 API key 或本地模型），不是裝好就能直接聊。
+- 目前已到 v1.7.7（圖卡寫 v1.7.2）、約 6.88 萬星；v1.7.5 起有繁體中文介面。
+
 ## 作者評估
 
 值得試，但別太早依賴：三種安裝路徑門檻低、Apache-2.0 商用友善、團隊為 LightRAG 作者技術底子紮實；但目前 v1.7.2 仍快速迭代、介面可能變，且缺乏量化的教學效果數據。對學習工具或記憶型 Agent 有興趣者，先用 Docker 跑一次再決定是否深入。
