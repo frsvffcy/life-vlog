@@ -1,5 +1,6 @@
 # AI 產圖
 
+- [照片轉和紙膠帶拼貼海報：上下雙區提示詞](2026-12-23-inkacalinka-washi-tape-collage-prompt.md)
 - [照片轉北歐風夢幻冬日聖誕插畫：長版與短版提示詞](2026-12-23-promptsbyjane-dreamy-winter-illustration-prompt.md)
 - [原照片轉日系超現實空間敘事漫畫：3:4 上下雙區提示詞](2026-12-22-adorcc88-japanese-surreal-comic-prompt.md)
 - [Dreamy AI Landscapes：古樹、森林與湖泊的九幅夢幻景觀](2026-12-14-lofipromt-dreamy-ai-landscapes.md)
