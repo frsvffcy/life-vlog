@@ -1,5 +1,6 @@
 # AI 技術
 
+- [微軟 Data Science for Beginners：10 週 20 堂資料科學入門課程](2026-12-23-aiposthub-microsoft-data-science-for-beginners.md)
 - [PageIndex：以階層式目錄與 LLM 推理取代向量檢索的 RAG 引擎](2026-12-22-simplifyinai-pageindex-vectorless-rag.md)
 - [xMemory：以先解耦再聚合的階層式檢索強化 AI Agent 長期記憶](2026-12-22-predev-dario-xmemory-agent-memory.md)
 - [Haystack：以顯式 Pipeline 建構 RAG 與 AI Agent 的 Python 框架](2026-12-14-aiposthub-haystack-modular-rag-agent-framework.md)
