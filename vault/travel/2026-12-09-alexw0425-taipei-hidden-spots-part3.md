@@ -24,7 +24,7 @@ tags: [旅遊, 台北, 小眾景點, 散步, 博物館, 自然景點]
 
 收集時頁面可見一支內嵌影片，未見獨立靜態照片。已保存平台提供的 1080p MP4 副本（約 39 MB、62 秒），並保留[原貼文連結](https://www.threads.com/@alex.w0425/post/DeeJlPWj_fn)：
 
-- [影片檔案：video.mp4](../attachments/threads-DeeJlPWj_fn/video.mp4)
+- 影片檔案：video.mp4（僅保存在本機，未收入 repo，網站上無法播放）
 
 影片來源為 @alex.w0425 的原貼文；原始作者及再散布授權狀態未確認，請勿將此副本作為自行創作或公開轉載。
 
