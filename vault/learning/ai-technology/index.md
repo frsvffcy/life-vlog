@@ -1,5 +1,6 @@
 # AI 技術
 
+- [AutoRAGBench：AI 代理自己設計 RAG 檢索系統](2026-12-23-aiposthub-autoragbench-guide.md)
 - [Hands-On Large Language Models：圖解 LLM 配套 Notebook](2026-12-23-aiposthub-hands-on-llm-guide.md)
 - [DeepTutor：會記住你學到哪的開源 AI 家教（HKUDS）](2026-12-23-magic-tw-deeptutor-guide.md)
 - [OpenAI Cookbook 官方實戰食譜庫：RAG、工具呼叫與微調範例](2026-12-23-aiposthub-openai-cookbook-guide.md)
