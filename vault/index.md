@@ -2,6 +2,7 @@
 
 ## 最新文章
 
+- 2026-12-23 — [國語遊戲集合站：南一、康軒、翰林三版國語爭霸戰](learning/teaching-resources/2026-12-23-iamjerryyang-chinese-game-hub.md)
 - 2026-12-23 — [北海道冬季地圖清單：66 個景點＋美食＋飯店（在地三年半整理）](travel/japan/2026-12-23-hitomi-life-hokkaido-winter-map-list.md)
 - 2026-12-23 — [曼谷首次自由行：自排行程心得與實用補充（附芭達雅）](travel/thailand/2026-12-23-yooyccc-bangkok-first-trip-guide.md)
 - 2026-12-23 — [LangChain 與 LangGraph 分工：從工具串接到有狀態代理流程](learning/ai-technology/2026-12-23-aiposthub-langchain-langgraph-guide.md)
@@ -11,7 +12,6 @@
 - 2026-12-23 — [台灣百年時空地圖：輸入地址對照日治老地圖與現代地貌](learning/history/2026-12-23-free-com-tw-taiwan-time-machine.md)
 - 2026-12-22 — [宜蘭五結溪和水產觀光工廠：門票折抵、DIY 體驗與海膳特餐](travel/taoyuan-hsinchu-miaoli-yilan/2026-12-22-sky0415-siho-aquatic-tourism-factory-yilan.md)
 - 2026-12-22 — [士林永公路 500 巷落羽松：交通、開放資訊與注意事項](travel/taipei/2026-12-22-karin-butterfly-yonggong-lane500-bald-cypress.md)
-- 2026-12-22 — [如何運用第一性原理思考來解決任何問題（8 頁整理）](learning/study-methods/2026-12-22-mapleeekuo-first-principles-thinking.md)
 
 ## 分類
 
