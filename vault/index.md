@@ -2,6 +2,7 @@
 
 ## 最新文章
 
+- 2026-12-23 — [照片轉樂高微縮場景：上下雙區提示詞](learning/ai-image/2026-12-23-cicichang-journal-lego-miniature-prompt.md)
 - 2026-12-23 — [DeepTutor：會記住你學到哪的開源 AI 家教（HKUDS）](learning/ai-technology/2026-12-23-magic-tw-deeptutor-guide.md)
 - 2026-12-23 — [OpenAI Cookbook 官方實戰食譜庫：RAG、工具呼叫與微調範例](learning/ai-technology/2026-12-23-aiposthub-openai-cookbook-guide.md)
 - 2026-12-23 — [國語遊戲集合站：南一、康軒、翰林三版國語爭霸戰](learning/teaching-resources/2026-12-23-iamjerryyang-chinese-game-hub.md)
@@ -11,7 +12,6 @@
 - 2026-12-23 — [照片轉和紙膠帶拼貼海報：上下雙區提示詞](learning/ai-image/2026-12-23-inkacalinka-washi-tape-collage-prompt.md)
 - 2026-12-23 — [照片轉北歐風夢幻冬日聖誕插畫：長版與短版提示詞](learning/ai-image/2026-12-23-promptsbyjane-dreamy-winter-illustration-prompt.md)
 - 2026-12-23 — [微軟 Data Science for Beginners：10 週 20 堂資料科學入門課程](learning/ai-technology/2026-12-23-aiposthub-microsoft-data-science-for-beginners.md)
-- 2026-12-23 — [台灣百年時空地圖：輸入地址對照日治老地圖與現代地貌](learning/history/2026-12-23-free-com-tw-taiwan-time-machine.md)
 
 ## 分類
 
