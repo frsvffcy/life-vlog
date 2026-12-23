@@ -2,6 +2,7 @@
 
 ## 最新文章
 
+- 2026-12-23 — [藍色筆線台灣城市海報：鋼筆淡彩提示詞](learning/ai-image/2026-12-23-ai-traveler-k-blue-pen-taiwan-poster-prompt.md)
 - 2026-12-23 — [Hands-On Large Language Models：圖解 LLM 配套 Notebook](learning/ai-technology/2026-12-23-aiposthub-hands-on-llm-guide.md)
 - 2026-12-23 — [照片轉樂高微縮場景：上下雙區提示詞](learning/ai-image/2026-12-23-cicichang-journal-lego-miniature-prompt.md)
 - 2026-12-23 — [DeepTutor：會記住你學到哪的開源 AI 家教（HKUDS）](learning/ai-technology/2026-12-23-magic-tw-deeptutor-guide.md)
@@ -11,7 +12,6 @@
 - 2026-12-23 — [曼谷首次自由行：自排行程心得與實用補充（附芭達雅）](travel/thailand/2026-12-23-yooyccc-bangkok-first-trip-guide.md)
 - 2026-12-23 — [LangChain 與 LangGraph 分工：從工具串接到有狀態代理流程](learning/ai-technology/2026-12-23-aiposthub-langchain-langgraph-guide.md)
 - 2026-12-23 — [照片轉和紙膠帶拼貼海報：上下雙區提示詞](learning/ai-image/2026-12-23-inkacalinka-washi-tape-collage-prompt.md)
-- 2026-12-23 — [照片轉北歐風夢幻冬日聖誕插畫：長版與短版提示詞](learning/ai-image/2026-12-23-promptsbyjane-dreamy-winter-illustration-prompt.md)
 
 ## 分類
 
