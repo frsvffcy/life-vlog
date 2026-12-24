@@ -1,5 +1,6 @@
 # 食譜
 
+- [天冷喝什麼？5 道電鍋清爽湯品](2026-12-24-alice913630-electric-cooker-soups.md)
 - [《做菜不用想》電鍋版晚餐菜單：4 人份分批蒸煮 20 張圖卡](2026-12-22-whereryoum-rice-cooker-weekly-menus.md)
 - [《做菜不用想》葷素搭配一週菜單：4 人份與單人餐共 40 張圖卡](2026-12-22-whereryoum-balanced-weekly-menus.md)
 - [《做菜不用想》氣炸鍋晚餐菜單：3 週共 20 餐採買與分批料理圖卡](2026-12-22-whereryoum-air-fryer-weekly-menus.md)
