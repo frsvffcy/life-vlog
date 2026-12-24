@@ -2,6 +2,8 @@
 
 ## 最新文章
 
+- 2026-12-24 — [韓國自由行退稅、實用 APP 全攻略：獨旅十天](travel/korea/2026-12-24-cyw-715-korea-solo-tax-refund-apps.md)
+- 2026-12-24 — [越南 5 天 4 夜分區攻略：北／中／南三路線](travel/vietnam/2026-12-24-kelly-hui-vietnam-5d4n-regional-guide.md)
 - 2026-12-23 — [SelfGraph：不用向量資料庫的 AI Agent 知識圖譜記憶](learning/ai-technology/2026-12-23-ethansavemoneydairy-selfgraph.md)
 - 2026-12-23 — [板橋粵香居：烤鴨、港點、粵菜都好吃到不行](food/banqiao/2026-12-23-arieltsai1206-banqiao-yuexiangju.md)
 - 2026-12-23 — [這些不花錢的儀式感，卻能溫暖孩子一輩子：10 個親子小儀式](life-guides/parenting/2026-12-23-jessiec1130-kewi-mommy-family-rituals.md)
@@ -10,8 +12,6 @@
 - 2026-12-23 — [Modern Web Guidance：Google 給 AI coding agent 的 200+ 現代 Web 指南](learning/frontend/2026-12-23-heyiamnick-modern-web-guidance.md)
 - 2026-12-23 — [txtai：向量搜尋、圖形與 SQL 一體的開源 embeddings 資料庫](learning/ai-technology/2026-12-23-simplifyinai-txtai-embeddings-database.md)
 - 2026-12-23 — [台灣公共圖書館一證通：互通整理與快速開通連結](learning/knowledge-management/2026-12-23-happy-3clatte-library-one-card-pass.md)
-- 2026-12-23 — [展時：用地圖找附近展覽，還能篩免費](entertainment/exhibitions/2026-12-23-anan-byte-zhan-shi-exhibition-map.md)
-- 2026-12-23 — [板橋天天來熱炒：水蓮、炒飯、鳳梨蝦球](food/banqiao/2026-12-23-yukihsuan923-banqiao-tiantianglai-rechao.md)
 
 ## 分類
 

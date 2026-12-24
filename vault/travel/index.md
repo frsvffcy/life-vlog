@@ -6,4 +6,6 @@
 - [中南部](central-south/index.md)
 - [日本](japan/index.md)
 - [泰國](thailand/index.md)
+- [韓國](korea/index.md)
+- [越南](vietnam/index.md)
 - [住宿推薦](stays/index.md)
