@@ -2,6 +2,7 @@
 
 ## 最新文章
 
+- 2026-12-25 — [黃燜雞：醬香濃郁超下飯](food/recipes/2026-12-25-crazyfoodplay-huangmen-ji.md)
 - 2026-12-24 — [天冷喝什麼？5 道電鍋清爽湯品](food/recipes/2026-12-24-alice913630-electric-cooker-soups.md)
 - 2026-12-24 — [韓國自由行退稅、實用 APP 全攻略：獨旅十天](travel/korea/2026-12-24-cyw-715-korea-solo-tax-refund-apps.md)
 - 2026-12-24 — [越南 5 天 4 夜分區攻略：北／中／南三路線](travel/vietnam/2026-12-24-kelly-hui-vietnam-5d4n-regional-guide.md)
@@ -11,7 +12,6 @@
 - 2026-12-23 — [語意向量＋AI agent：每週清理規則重複與矛盾，維護 SSOT](learning/ai-collaboration/2026-12-23-dustin-gmat-semantic-vector-ssot-cleanup.md)
 - 2026-12-23 — [板橋十饗：鹽味炒飯配現炸雞排](food/banqiao/2026-12-23-maruko-chou613-banqiao-shixiang-fried-rice.md)
 - 2026-12-23 — [Modern Web Guidance：Google 給 AI coding agent 的 200+ 現代 Web 指南](learning/frontend/2026-12-23-heyiamnick-modern-web-guidance.md)
-- 2026-12-23 — [txtai：向量搜尋、圖形與 SQL 一體的開源 embeddings 資料庫](learning/ai-technology/2026-12-23-simplifyinai-txtai-embeddings-database.md)
 
 ## 分類
 
