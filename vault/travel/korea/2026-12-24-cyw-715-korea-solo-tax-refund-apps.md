@@ -20,6 +20,40 @@ tags: [旅遊, 韓國, 自由行, 退稅, APP, 獨旅]
 - 附帶韓國延伸到日本的渡輪行程，示範翻譯日本居酒屋手寫菜單。
 - 結尾圖解：訂房／交通／翻譯 APP 總整理、釜山旅行清單（eSIM、T-money、轉接頭、入境卡、保險、信用卡提醒），以及退稅說明（店內即時退稅、市區退稅、機場／港口退稅流程）。
 
+## 圖片
+
+![封面：韓國自由行全攻略，退稅＋Checklist＋推薦 APP](../../attachments/threads-DbabWSwk5MI/photo-01.jpg)
+
+*封面：韓元、台灣護照、濟州航空行李牌與轉接頭等行前物品。*
+
+![韓國獨旅必備 APP 九宮格](../../attachments/threads-DbabWSwk5MI/photo-02.jpg)
+
+*必備 APP：Kakao T、Uber、BucaCheck、KuliKuli、Klook、KKday、Trip.com、Agoda、Google Maps。*
+
+![KuliKuli 拍照翻譯韓文菜單（影片截圖）](../../attachments/threads-DbabWSwk5MI/photo-03.jpg)
+
+*影片截圖：KuliKuli 拍照翻譯韓文餐廳菜單。*
+
+![KuliKuli 翻譯藥妝產品說明（影片截圖）](../../attachments/threads-DbabWSwk5MI/photo-04.jpg)
+
+*影片截圖：翻譯藥妝產品功效／成分。*
+
+![KuliKuli 收據翻譯記帳（影片截圖）](../../attachments/threads-DbabWSwk5MI/photo-05.jpg)
+
+*影片截圖：收據明細一鍵翻譯，分帳記帳。*
+
+![行前、交通、翻譯 APP 總整理](../../attachments/threads-DbabWSwk5MI/photo-06.jpg)
+
+*APP 總整理：機票住宿、行程票券、叫車、導航與翻譯。*
+
+![釜山旅遊 Check list](../../attachments/threads-DbabWSwk5MI/photo-07.jpg)
+
+*釜山旅遊清單：eSIM、T-money、轉接頭、入境卡、保險、信用卡等。*
+
+![韓國退稅標準與步驟](../../attachments/threads-DbabWSwk5MI/photo-08.jpg)
+
+*退稅標準與步驟：現場、市區、機場／港口三種方式。*
+
 ## 作者回文補充
 
 - KuliKuli「泡麵翻譯」：一鍵拍照翻譯，還能顯示熱量與營養等級，兼作飲控幫手；作者另補了退稅流程圖。
@@ -40,5 +74,5 @@ tags: [旅遊, 韓國, 自由行, 退稅, APP, 獨旅]
 
 ## 說明
 
-- 本次整理未取得可保存的輪播原圖（連接工具不提供媒體連結），圖片內容以上方文字摘要呈現，完整圖解請看原貼文。
+- 輪播共 9 則媒體，本筆記收錄 8 張：5 張圖解原圖與 3 張影片截圖（菜單翻譯、藥妝翻譯、收據記帳）。另 1 支日本居酒屋手寫菜單翻譯示範影片與韓國主文較無關，未收錄，完整內容請看原貼文。
 - 回覆共 93 則已全數確認，多為收藏與感謝；實質討論集中在地圖（Google vs NAVER）與翻譯 APP（KuliKuli vs Papago）兩題，已歸納如上。
