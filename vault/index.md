@@ -2,6 +2,7 @@
 
 ## 最新文章
 
+- 2026-12-26 — [2026 福岡完整攻略：博多、天神、太宰府、糸島圖卡懶人包](travel/japan/2026-12-26-fattsai-fukuoka-complete-guide.md)
 - 2026-12-26 — [大阪 3 天 2 夜懶人攻略：心齋橋、大阪城、環球影城](travel/japan/2026-12-25-liuyuanyuan5566-osaka-3d2n.md)
 - 2026-12-25 — [可樂滷五花肉鳥蛋（簡單做料理系列）](food/recipes/2026-12-25-hsienhunghung-cola-braised-pork-belly.md)
 - 2026-12-25 — [蘋果燉豬排](food/recipes/2026-12-25-1110marian0001-apple-braised-pork-chop.md)
@@ -11,7 +12,6 @@
 - 2026-12-25 — [黃燜雞：醬香濃郁超下飯](food/recipes/2026-12-25-crazyfoodplay-huangmen-ji.md)
 - 2026-12-24 — [天冷喝什麼？5 道電鍋清爽湯品](food/recipes/2026-12-24-alice913630-electric-cooker-soups.md)
 - 2026-12-24 — [韓國自由行退稅、實用 APP 全攻略：獨旅十天](travel/korea/2026-12-24-cyw-715-korea-solo-tax-refund-apps.md)
-- 2026-12-24 — [越南 5 天 4 夜分區攻略：北／中／南三路線](travel/vietnam/2026-12-24-kelly-hui-vietnam-5d4n-regional-guide.md)
 
 ## 分類
 
