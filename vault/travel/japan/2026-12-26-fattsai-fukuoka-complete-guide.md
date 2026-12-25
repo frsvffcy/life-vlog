@@ -113,9 +113,22 @@ tags: [旅遊, 日本, 福岡, 博多, 天神, 太宰府, 糸島, 懶人攻略]
 
 ![4 天 3 夜第一次福岡行程](../../attachments/threads-DhWuCSlGC_S/photo-18.jpg)
 
-最後一張制霸總結：選擇公式、必吃必買一張搞定。
+制霸總結：選擇公式、必吃必買一張搞定。
 
 ![福岡制霸最後一張：重點總結](../../attachments/threads-DhWuCSlGC_S/photo-19.jpg)
+
+## 住宿推薦 TOP 30
+
+圖卡特別篇：30 間住宿依價位由高到低分四級（2026 常態價格僅供參考，完整名單以圖卡為準）。
+
+- **S 頂級奢華（6 間）**：福岡麗思卡爾頓酒店、ONE FUKUOKA HOTEL、WITH THE STYLE FUKUOKA、博多都酒店、福岡君悅酒店、福岡大倉酒店
+- **A+ 高級＋位置強（7 間）**：博多王子大飯店、福岡索拉利亞西鐵酒店、福岡日航酒店、福岡華盛頓酒店、Palazzo 飯店、The Luigans Spa & Resort、Hilton Fukuoka Sea Hawk（圖卡編號 07–13）
+- **A 第一次去非常好用（7 間）**：THE BLOSSOM HAKATA Premier、福岡 CANVAS 酒店、福岡皇家花園酒店、The Basics Fukuoka、博多大和魯內酒店、福岡全日空皇冠假日酒店等（編號 14–20）
+- **B+ 價格與位置平衡（10 間）**：天神 Dormy Inn PREMIUM、福岡日航城市酒店、JR KYUSHU HOTEL Blossom 博多中央、KOKO HOTEL 福岡天神、THE BREAKFAST HOTEL 福岡天神等（編號 21–30）
+
+選住宿快速公式：第一次去選博多或天神、奢華度假選麗思卡爾頓、2025 新開幕選 ONE FUKUOKA HOTEL、不想踩雷選博多都酒店、看海度假選 Hilton Fukuoka Sea Hawk。
+
+![福岡住宿推薦 TOP 30：住宿價位由高到低](../../attachments/threads-DhWuCSlGC_S/photo-20.jpg)
 
 ## 留言補充與限制
 
