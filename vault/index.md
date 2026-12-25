@@ -2,6 +2,7 @@
 
 ## 最新文章
 
+- 2026-12-25 — [可樂滷五花肉鳥蛋（簡單做料理系列）](food/recipes/2026-12-25-hsienhunghung-cola-braised-pork-belly.md)
 - 2026-12-25 — [蘋果燉豬排](food/recipes/2026-12-25-1110marian0001-apple-braised-pork-chop.md)
 - 2026-12-25 — [嘉義山中小木屋「賴坤陽的家」一泊二食](travel/stays/2026-12-25-nienwei-lai-home-cabin.md)
 - 2026-12-25 — [板橋早午餐推薦彙整（網友回覆整理）](food/banqiao/2026-12-25-trend-hannah-banqiao-brunch-recommendations.md)
@@ -11,7 +12,6 @@
 - 2026-12-24 — [韓國自由行退稅、實用 APP 全攻略：獨旅十天](travel/korea/2026-12-24-cyw-715-korea-solo-tax-refund-apps.md)
 - 2026-12-24 — [越南 5 天 4 夜分區攻略：北／中／南三路線](travel/vietnam/2026-12-24-kelly-hui-vietnam-5d4n-regional-guide.md)
 - 2026-12-23 — [SelfGraph：不用向量資料庫的 AI Agent 知識圖譜記憶](learning/ai-technology/2026-12-23-ethansavemoneydairy-selfgraph.md)
-- 2026-12-23 — [板橋粵香居：烤鴨、港點、粵菜都好吃到不行](food/banqiao/2026-12-23-arieltsai1206-banqiao-yuexiangju.md)
 
 ## 分類
 
