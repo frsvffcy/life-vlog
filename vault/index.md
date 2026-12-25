@@ -2,6 +2,7 @@
 
 ## 最新文章
 
+- 2026-12-25 — [嘉義山中小木屋「賴坤陽的家」一泊二食](travel/stays/2026-12-25-nienwei-lai-home-cabin.md)
 - 2026-12-25 — [板橋早午餐推薦彙整（網友回覆整理）](food/banqiao/2026-12-25-trend-hannah-banqiao-brunch-recommendations.md)
 - 2026-12-25 — [板橋新埔站 8 間無限回購小吃](food/banqiao/2026-12-25-bluelineikeahouse-xinpu-8-eateries.md)
 - 2026-12-25 — [黃燜雞：醬香濃郁超下飯](food/recipes/2026-12-25-crazyfoodplay-huangmen-ji.md)
@@ -11,7 +12,6 @@
 - 2026-12-23 — [SelfGraph：不用向量資料庫的 AI Agent 知識圖譜記憶](learning/ai-technology/2026-12-23-ethansavemoneydairy-selfgraph.md)
 - 2026-12-23 — [板橋粵香居：烤鴨、港點、粵菜都好吃到不行](food/banqiao/2026-12-23-arieltsai1206-banqiao-yuexiangju.md)
 - 2026-12-23 — [這些不花錢的儀式感，卻能溫暖孩子一輩子：10 個親子小儀式](life-guides/parenting/2026-12-23-jessiec1130-kewi-mommy-family-rituals.md)
-- 2026-12-23 — [語意向量＋AI agent：每週清理規則重複與矛盾，維護 SSOT](learning/ai-collaboration/2026-12-23-dustin-gmat-semantic-vector-ssot-cleanup.md)
 
 ## 分類
 
