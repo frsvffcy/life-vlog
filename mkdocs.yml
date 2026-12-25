@@ -145,6 +145,7 @@ nav:
           - learning/ai-image/2026-12-14-cicichang-journal-risograph-postcard-prompt.md
           - learning/ai-image/2026-12-14-cicichang-journal-embossed-paper-relief-poster-prompt.md
           - learning/ai-image/2026-12-14-ai-traveler-k-anime-travel-illustration-prompt.md
+          - learning/ai-image/2026-12-10-ai-traveler-k-ink-gouache-city-poster-prompt.md
           - learning/ai-image/travel-photo-diorama.md
           - learning/ai-image/2026-10-06-gjirokaster-travel-poster.md
           - learning/ai-image/2026-10-06-ai-visual-prompt-cookbook.md
@@ -180,6 +181,7 @@ nav:
           - learning/ai-collaboration/2026-12-14-aiposthub-lazygit-terminal-git-ui.md
           - learning/ai-collaboration/2026-12-10-agent-flow-google-ai-plan-toolchain.md
           - learning/ai-collaboration/2026-12-10-romanticamaj-cinematic-deck.md
+          - learning/ai-collaboration/2026-12-10-s2339956-gemini-remote-linux-environment.md
           - learning/ai-collaboration/2026-12-02-ollama-hermes-local-coding-agent-workflow.md
           - learning/ai-collaboration/2026-12-02-rea-ai-agent-software-reverse-engineering.md
           - learning/ai-collaboration/2026-11-30-codebase-memory-mcp-local-code-knowledge-graph.md
@@ -209,7 +211,10 @@ nav:
           - learning/ai-technology/2026-12-14-aiposthub-semantic-kernel-agent-framework.md
           - learning/ai-technology/2026-12-14-aiposthub-quivr-continuous-ingestion-search-alerts.md
           - learning/ai-technology/2026-12-14-aiposthub-txtai-all-in-one-ai-framework.md
+          - learning/ai-technology/2026-12-14-geektime-agent-development-roadmap.md
           - learning/ai-technology/2026-12-10-aiposthub-stanford-cs224w-graph-machine-learning.md
+          - learning/ai-technology/2026-12-10-largitdata-atto-compact-embedding-models.md
+          - learning/ai-technology/2026-12-10-todays-code-memo-memory-as-a-model.md
           - learning/ai-technology/2026-11-26-microsoft-ai-agents-for-beginners.md
           - learning/ai-technology/2026-11-26-d2l-zh-deep-learning.md
           - learning/ai-technology/2026-11-26-mlsysbook-machine-learning-systems.md
@@ -241,6 +246,8 @@ nav:
           - learning/system-design/2026-11-30-designed-to-scale-interactive-system-design.md
           - learning/system-design/2026-11-30-algomaster-system-design-mock-interviews.md
           - learning/system-design/2026-12-14-javaji-spring-boot-4.2-upgrade-notes.md
+          - learning/system-design/2026-12-14-javaji-log-trace-mdc-async-context.md
+          - learning/system-design/2026-12-14-laker-springboot-tomcat-connection-concurrency.md
       - 影像編輯:
           - learning/image-editing/index.md
           - learning/image-editing/2026-11-30-jhangyu-lightcraft-photo-editor.md
