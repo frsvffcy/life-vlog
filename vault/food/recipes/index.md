@@ -1,5 +1,6 @@
 # 食譜
 
+- [蘋果燉豬排](2026-12-25-1110marian0001-apple-braised-pork-chop.md)
 - [黃燜雞：醬香濃郁超下飯](2026-12-25-crazyfoodplay-huangmen-ji.md)
 - [天冷喝什麼？5 道電鍋清爽湯品](2026-12-24-alice913630-electric-cooker-soups.md)
 - [《做菜不用想》電鍋版晚餐菜單：4 人份分批蒸煮 20 張圖卡](2026-12-22-whereryoum-rice-cooker-weekly-menus.md)
