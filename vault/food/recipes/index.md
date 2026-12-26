@@ -1,5 +1,6 @@
 # 食譜
 
+- [洋蔥醬香雞腿排（台式鐵板燒風味）](2026-12-26-snow902-onion-sauce-chicken-thigh.md)
 - [可樂滷五花肉鳥蛋（簡單做料理系列）](2026-12-25-hsienhunghung-cola-braised-pork-belly.md)
 - [蘋果燉豬排](2026-12-25-1110marian0001-apple-braised-pork-chop.md)
 - [黃燜雞：醬香濃郁超下飯](2026-12-25-crazyfoodplay-huangmen-ji.md)
