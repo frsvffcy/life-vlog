@@ -2,6 +2,7 @@
 
 ## 最新文章
 
+- 2026-12-28 — [用 Gemini Live 練英文口說（Chrome 邊看影片邊即時語音互動）](learning/english/2026-12-28-jimsongkuai-gemini-live-english-speaking.md)
 - 2026-12-27 — [太魯閣晶英酒店——峽谷裡的度假飯店](travel/stays/2026-12-27-liyannnnnn1995-silks-place-taroko.md)
 - 2026-12-26 — [洋蔥醬香雞腿排（台式鐵板燒風味）](food/recipes/2026-12-26-snow902-onion-sauce-chicken-thigh.md)
 - 2026-12-26 — [2026 福岡完整攻略：博多、天神、太宰府、糸島圖卡懶人包](travel/japan/2026-12-26-fattsai-fukuoka-complete-guide.md)
@@ -11,7 +12,6 @@
 - 2026-12-25 — [嘉義山中小木屋「賴坤陽的家」一泊二食](travel/stays/2026-12-25-nienwei-lai-home-cabin.md)
 - 2026-12-25 — [板橋早午餐推薦彙整（網友回覆整理）](food/banqiao/2026-12-25-trend-hannah-banqiao-brunch-recommendations.md)
 - 2026-12-25 — [板橋新埔站 8 間無限回購小吃](food/banqiao/2026-12-25-bluelineikeahouse-xinpu-8-eateries.md)
-- 2026-12-25 — [黃燜雞：醬香濃郁超下飯](food/recipes/2026-12-25-crazyfoodplay-huangmen-ji.md)
 
 ## 分類
 
