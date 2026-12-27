@@ -2,6 +2,7 @@
 
 ## 最新文章
 
+- 2026-12-28 — [鶯歌親子一日遊——四座特色公園與必吃美食](travel/new-taipei-keelung/2026-12-28-blogimove-yingge-family-day-trip.md)
 - 2026-12-28 — [福岡必玩必吃圖卡彙整（在地台灣人回覆串）](travel/japan/2026-12-28-masao-japan-fukuoka-must-eat-play.md)
 - 2026-12-28 — [2026 沖繩制霸完全攻略：本島、宮古島、石垣島與離島圖卡懶人包](travel/japan/2026-12-28-fattsai-okinawa-complete-guide.md)
 - 2026-12-28 — [用 Gemini Live 練英文口說（Chrome 邊看影片邊即時語音互動）](learning/english/2026-12-28-jimsongkuai-gemini-live-english-speaking.md)
@@ -11,7 +12,6 @@
 - 2026-12-26 — [大阪 3 天 2 夜懶人攻略：心齋橋、大阪城、環球影城](travel/japan/2026-12-25-liuyuanyuan5566-osaka-3d2n.md)
 - 2026-12-25 — [可樂滷五花肉鳥蛋（簡單做料理系列）](food/recipes/2026-12-25-hsienhunghung-cola-braised-pork-belly.md)
 - 2026-12-25 — [蘋果燉豬排](food/recipes/2026-12-25-1110marian0001-apple-braised-pork-chop.md)
-- 2026-12-25 — [嘉義山中小木屋「賴坤陽的家」一泊二食](travel/stays/2026-12-25-nienwei-lai-home-cabin.md)
 
 ## 分類
 
