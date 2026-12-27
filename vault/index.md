@@ -2,6 +2,7 @@
 
 ## 最新文章
 
+- 2026-12-28 — [福岡必玩必吃圖卡彙整（在地台灣人回覆串）](travel/japan/2026-12-28-masao-japan-fukuoka-must-eat-play.md)
 - 2026-12-28 — [2026 沖繩制霸完全攻略：本島、宮古島、石垣島與離島圖卡懶人包](travel/japan/2026-12-28-fattsai-okinawa-complete-guide.md)
 - 2026-12-28 — [用 Gemini Live 練英文口說（Chrome 邊看影片邊即時語音互動）](learning/english/2026-12-28-jimsongkuai-gemini-live-english-speaking.md)
 - 2026-12-27 — [太魯閣晶英酒店——峽谷裡的度假飯店](travel/stays/2026-12-27-liyannnnnn1995-silks-place-taroko.md)
@@ -11,7 +12,6 @@
 - 2026-12-25 — [可樂滷五花肉鳥蛋（簡單做料理系列）](food/recipes/2026-12-25-hsienhunghung-cola-braised-pork-belly.md)
 - 2026-12-25 — [蘋果燉豬排](food/recipes/2026-12-25-1110marian0001-apple-braised-pork-chop.md)
 - 2026-12-25 — [嘉義山中小木屋「賴坤陽的家」一泊二食](travel/stays/2026-12-25-nienwei-lai-home-cabin.md)
-- 2026-12-25 — [板橋早午餐推薦彙整（網友回覆整理）](food/banqiao/2026-12-25-trend-hannah-banqiao-brunch-recommendations.md)
 
 ## 分類
 
