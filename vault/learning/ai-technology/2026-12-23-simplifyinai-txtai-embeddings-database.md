@@ -37,3 +37,7 @@ Embeddings 為核心，含 Sparse、Dense、Database、Graph 四區塊，支援�
 
 - 向量、圖形、SQL 同一儲存，可避免 embedding 索引與關聯資料來源不同步、免維護第二套系統；代價是接受單一系統的擴展上限與單一專案的路線圖。對多數 RAG 應用，這筆交易划算。
 - 精確產品 ID 混合鬆散描述，是這類系統的好測試案例。
+
+## 相關筆記
+
+- [txtai：整合語意搜尋、RAG 與 AI 工作流的一體化 Python 框架](2026-12-14-aiposthub-txtai-all-in-one-ai-framework.md)——同一工具的詳細選型提醒，與本篇的精簡架構介紹互補。

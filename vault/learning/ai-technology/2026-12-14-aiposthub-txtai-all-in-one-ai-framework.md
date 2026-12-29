@@ -51,3 +51,7 @@ txtai 是供開發者建置 AI 應用的框架，不是現成的企業知識庫�
 - [RAG in Python 教學影片](https://www.youtube.com/watch?v=UTdT6OsKwKA)
 
 本筆記依 2026-12-14 查閱的貼文、文章與 txtai 專案頁整理。功能、相依版本、星數與文件內容可能變動，使用時請以官方來源為準。
+
+## 相關筆記
+
+- [txtai：向量搜尋、圖形與 SQL 一體的開源 embeddings 資料庫](2026-12-23-simplifyinai-txtai-embeddings-database.md)——同一工具的精簡架構介紹，與本篇的詳細選型提醒互補。

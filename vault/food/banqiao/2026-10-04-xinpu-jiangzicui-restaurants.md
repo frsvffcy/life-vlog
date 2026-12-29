@@ -55,3 +55,7 @@ tags: [美食, 新北, 板橋, 新埔, 江子翠]
 ![榮饗川味館的家常熱炒](../../attachments/threads-DeEB3dtmWUn/example-07.jpg)
 
 目前可見留言中未見作者回覆或獨立媒體。
+
+## 相關筆記
+
+- [板橋新埔站 8 間無限回購小吃](2026-12-25-bluelineikeahouse-xinpu-8-eateries.md)——同作者的新埔清單，與本篇 7 間店家零重疊，合起來共 15 間。
