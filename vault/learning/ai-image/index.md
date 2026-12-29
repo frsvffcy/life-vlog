@@ -1,5 +1,6 @@
 # AI 產圖
 
+- [照片上下拼貼 Q 版手繪 Prompt](2026-12-29-34house-photo-doodle-prompt.md)
 - [藍色筆線台灣城市海報：鋼筆淡彩提示詞](2026-12-23-ai-traveler-k-blue-pen-taiwan-poster-prompt.md)
 - [照片轉樂高微縮場景：上下雙區提示詞](2026-12-23-cicichang-journal-lego-miniature-prompt.md)
 - [照片轉和紙膠帶拼貼海報：上下雙區提示詞](2026-12-23-inkacalinka-washi-tape-collage-prompt.md)
