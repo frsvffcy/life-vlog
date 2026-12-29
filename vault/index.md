@@ -2,6 +2,7 @@
 
 ## 最新文章
 
+- 2026-12-30 — [漫步阿里山 5 條步道：二延平、特富野、二萬坪、龍銀山、龍美](travel/central-south/2026-12-30-chiayitravel-alishan-5-trails.md)
 - 2026-12-29 — [照片上下拼貼 Q 版手繪 Prompt](learning/ai-image/2026-12-29-34house-photo-doodle-prompt.md)
 - 2026-12-28 — [0–6 歲發展里程碑免費工具（兒童物理治療師自製）](life-guides/parenting/2026-12-28-asclepiu-0914-child-milestone-0-6.md)
 - 2026-12-28 — [鶯歌親子一日遊——四座特色公園與必吃美食](travel/new-taipei-keelung/2026-12-28-blogimove-yingge-family-day-trip.md)
@@ -11,7 +12,6 @@
 - 2026-12-26 — [洋蔥醬香雞腿排（台式鐵板燒風味）](food/recipes/2026-12-26-snow902-onion-sauce-chicken-thigh.md)
 - 2026-12-26 — [2026 福岡完整攻略：博多、天神、太宰府、糸島圖卡懶人包](travel/japan/2026-12-26-fattsai-fukuoka-complete-guide.md)
 - 2026-12-26 — [大阪 3 天 2 夜懶人攻略：心齋橋、大阪城、環球影城](travel/japan/2026-12-25-liuyuanyuan5566-osaka-3d2n.md)
-- 2026-12-25 — [可樂滷五花肉鳥蛋（簡單做料理系列）](food/recipes/2026-12-25-hsienhunghung-cola-braised-pork-belly.md)
 
 ## 分類
 
